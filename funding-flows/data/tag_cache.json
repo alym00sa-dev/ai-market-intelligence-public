@@ -5930,5 +5930,9 @@
  "GB-GOV-10-RP_07_304311": {
   "ai": true,
   "category": "health_ai"
+ },
+ "XI-IATI-EC_INTPA-2024-ACT-62451": {
+  "ai": true,
+  "category": "governance_policy"
  }
 }
