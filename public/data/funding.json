@@ -1,9 +1,9 @@
 {
- "built_at": 1795968485,
+ "built_at": 1796069187,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 528519921,
-  "activities": 541,
+  "usd": 534883578,
+  "activities": 544,
   "donors": 63,
   "recipients": 71,
   "year_min": 2023,
@@ -13,8 +13,8 @@
   {
    "name": "Global / multi-country",
    "iso3": null,
-   "usd": 357494932,
-   "activities": 249
+   "usd": 363672985,
+   "activities": 250
   },
   {
    "name": "Argentina",
@@ -37,8 +37,8 @@
   {
    "name": "South Africa",
    "iso3": "ZAF",
-   "usd": 14202683,
-   "activities": 23
+   "usd": 14388287,
+   "activities": 24
   },
   {
    "name": "Turkey",
@@ -254,7 +254,7 @@
    "name": "Nepal",
    "iso3": "NPL",
    "usd": 222004,
-   "activities": 1
+   "activities": 2
   },
   {
    "name": "Malaysia",
@@ -451,8 +451,8 @@
   },
   {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "usd": 70814576,
-   "activities": 15
+   "usd": 77178233,
+   "activities": 18
   },
   {
    "donor": "Wellcome Trust",
@@ -763,7 +763,7 @@
  "by_sector": [
   {
    "code": "governance_policy",
-   "usd": 161808513
+   "usd": 161916826
   },
   {
    "code": "research",
@@ -787,19 +787,19 @@
   },
   {
    "code": "capacity_building",
-   "usd": 16590324
+   "usd": 17091921
   },
   {
    "code": "financial_inclusion",
    "usd": 16548269
   },
   {
-   "code": "infrastructure_compute",
-   "usd": 12794586
+   "code": "other",
+   "usd": 14039958
   },
   {
-   "code": "other",
-   "usd": 8471815
+   "code": "infrastructure_compute",
+   "usd": 12980190
   }
  ],
  "by_year": [
@@ -817,19 +817,19 @@
   },
   {
    "year": 2026,
-   "usd": 1996064
+   "usd": 8359721
   }
  ],
  "flows": [
   {
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "Global / multi-country",
+   "usd": 74569511
+  },
+  {
    "donor": "Gates Foundation",
    "recipient": "Global / multi-country",
    "usd": 73105988
-  },
-  {
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Global / multi-country",
-   "usd": 68391458
   },
   {
    "donor": "European Commission - Directorate-General for International Partnerships",
@@ -1229,6 +1229,25 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 5801053
+    }
+   ]
+  },
+  {
+   "id": "GB-GOV-1-301542-407",
+   "title": "Collaborative strategic partnership with Wellcome Trust.",
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "Global / multi-country",
+   "sector": "Medical research",
+   "ai_category": "other",
+   "usd": 5568143,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-301542-407",
+   "allocations": [
+    {
+     "name": "Global / multi-country",
+     "iso3": null,
+     "usd": 5568143
     }
    ]
   },
@@ -3605,6 +3624,25 @@
    ]
   },
   {
+   "id": "GB-GOV-1-400199-409",
+   "title": "WARIH Bilateral - Science Journalists Capacity Building, and AI/Digital Technical Expertise for Ghana and Nigeria",
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "Global / multi-country",
+   "sector": "ICT",
+   "ai_category": "capacity_building",
+   "usd": 501597,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400199-409",
+   "allocations": [
+    {
+     "name": "Global / multi-country",
+     "iso3": null,
+     "usd": 501597
+    }
+   ]
+  },
+  {
    "id": "CRS-2023-5873981",
    "title": "AI in Education in LMICs",
    "donor": "Jacobs Foundation",
@@ -5734,6 +5772,25 @@
    ]
   },
   {
+   "id": "GB-GOV-1-400199-413",
+   "title": "Southern Africa Bilateral - Building Sustainable AI Innovation Hubs",
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "South Africa",
+   "sector": "ICT",
+   "ai_category": "infrastructure_compute",
+   "usd": 185604,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400199-413",
+   "allocations": [
+    {
+     "name": "South Africa",
+     "iso3": "ZAF",
+     "usd": 185604
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6138596",
    "title": "AquaData: how to improve operational efficiency with the use of Artificial Intelligence",
    "donor": "Inter-American Development Bank",
@@ -6661,6 +6718,25 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 110000
+    }
+   ]
+  },
+  {
+   "id": "GB-GOV-1-400101-410",
+   "title": "Tier 2: SEA - Secretariat for UK-Southeast Asia AI Governance Network",
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "Global / multi-country",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 108313,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400101-410",
+   "allocations": [
+    {
+     "name": "Global / multi-country",
+     "iso3": null,
+     "usd": 108313
     }
    ]
   },
@@ -11302,20 +11378,20 @@
    ]
   },
   {
-   "id": "GB-GOV-1-400101-410",
-   "title": "Tier 2: SEA - UK-SEA AI Governance Network",
+   "id": "GB-GOV-1-400101-414",
+   "title": "Responsible, inclusive and sustainable AI future for Nepal",
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Global / multi-country",
+   "recipient": "Nepal",
    "sector": "ICT",
    "ai_category": "governance_policy",
    "usd": 0,
    "year": 2026,
    "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400101-410",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400101-414",
    "allocations": [
     {
-     "name": "Global / multi-country",
-     "iso3": null,
+     "name": "Nepal",
+     "iso3": "NPL",
      "usd": 0
     }
    ]
@@ -11373,25 +11449,6 @@
     {
      "name": "PL",
      "iso3": "PL",
-     "usd": 0
-    }
-   ]
-  },
-  {
-   "id": "GB-GOV-1-301542-407",
-   "title": "Collaborative strategic partnership with Wellcome Trust.",
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Global / multi-country",
-   "sector": "Medical research",
-   "ai_category": "other",
-   "usd": 0,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-301542-407",
-   "allocations": [
-    {
-     "name": "Global / multi-country",
-     "iso3": null,
      "usd": 0
     }
    ]

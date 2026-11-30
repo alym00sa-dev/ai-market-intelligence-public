@@ -5934,5 +5934,17 @@
  "XI-IATI-EC_INTPA-2024-ACT-62451": {
   "ai": true,
   "category": "governance_policy"
+ },
+ "GB-GOV-1-400101-414": {
+  "ai": true,
+  "category": "governance_policy"
+ },
+ "GB-GOV-1-400199-409": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "GB-GOV-1-400199-413": {
+  "ai": true,
+  "category": "infrastructure_compute"
  }
 }
