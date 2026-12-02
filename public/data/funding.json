@@ -1,11 +1,11 @@
 {
- "built_at": 1796069187,
+ "built_at": 1796184798,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 534883578,
-  "activities": 544,
-  "donors": 63,
-  "recipients": 71,
+  "usd": 532021369,
+  "activities": 542,
+  "donors": 62,
+  "recipients": 69,
   "year_min": 2023,
   "year_max": 2026
  },
@@ -13,7 +13,7 @@
   {
    "name": "Global / multi-country",
    "iso3": null,
-   "usd": 363672985,
+   "usd": 363678251,
    "activities": 250
   },
   {
@@ -25,8 +25,8 @@
   {
    "name": "India",
    "iso3": "IND",
-   "usd": 31796620,
-   "activities": 38
+   "usd": 30004906,
+   "activities": 37
   },
   {
    "name": "Kenya",
@@ -37,7 +37,7 @@
   {
    "name": "South Africa",
    "iso3": "ZAF",
-   "usd": 14388287,
+   "usd": 14388460,
    "activities": 24
   },
   {
@@ -149,12 +149,6 @@
    "activities": 6
   },
   {
-   "name": "US",
-   "iso3": "US",
-   "usd": 852545,
-   "activities": 1
-  },
-  {
    "name": "Uganda",
    "iso3": "UGA",
    "usd": 826206,
@@ -242,12 +236,6 @@
    "name": "Paraguay",
    "iso3": null,
    "usd": 226218,
-   "activities": 1
-  },
-  {
-   "name": "CH",
-   "iso3": "CH",
-   "usd": 223389,
    "activities": 1
   },
   {
@@ -389,6 +377,12 @@
    "activities": 1
   },
   {
+   "name": "Chad",
+   "iso3": "TCD",
+   "usd": 9284,
+   "activities": 1
+  },
+  {
    "name": "Central African Rep.",
    "iso3": "CAF",
    "usd": 9284,
@@ -397,12 +391,6 @@
   {
    "name": "Gabon",
    "iso3": "GAB",
-   "usd": 9284,
-   "activities": 1
-  },
-  {
-   "name": "Chad",
-   "iso3": "TCD",
    "usd": 9284,
    "activities": 1
   },
@@ -446,12 +434,12 @@
  "by_donor": [
   {
    "donor": "Gates Foundation",
-   "usd": 125260372,
-   "activities": 131
+   "usd": 123468658,
+   "activities": 130
   },
   {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "usd": 77178233,
+   "usd": 77183672,
    "activities": 18
   },
   {
@@ -563,11 +551,6 @@
    "donor": "Asian Development Bank",
    "usd": 1090000,
    "activities": 4
-  },
-  {
-   "donor": "United Nations Office for Project Services (UNOPS)",
-   "usd": 1075934,
-   "activities": 1
   },
   {
    "donor": "Sweden",
@@ -763,7 +746,7 @@
  "by_sector": [
   {
    "code": "governance_policy",
-   "usd": 161916826
+   "usd": 160840993
   },
   {
    "code": "research",
@@ -786,30 +769,30 @@
    "usd": 18876453
   },
   {
-   "code": "capacity_building",
-   "usd": 17091921
-  },
-  {
    "code": "financial_inclusion",
    "usd": 16548269
   },
   {
+   "code": "capacity_building",
+   "usd": 15300207
+  },
+  {
    "code": "other",
-   "usd": 14039958
+   "usd": 14045123
   },
   {
    "code": "infrastructure_compute",
-   "usd": 12980190
+   "usd": 12980363
   }
  ],
  "by_year": [
   {
    "year": 2023,
-   "usd": 147148289
+   "usd": 146072355
   },
   {
    "year": 2024,
-   "usd": 351588067
+   "usd": 349796353
   },
   {
    "year": 2025,
@@ -817,14 +800,14 @@
   },
   {
    "year": 2026,
-   "usd": 8359721
+   "usd": 8365160
   }
  ],
  "flows": [
   {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
    "recipient": "Global / multi-country",
-   "usd": 74569511
+   "usd": 74574777
   },
   {
    "donor": "Gates Foundation",
@@ -854,7 +837,7 @@
   {
    "donor": "Gates Foundation",
    "recipient": "India",
-   "usd": 21109210
+   "usd": 19317496
   },
   {
    "donor": "EU Institutions",
@@ -1239,7 +1222,7 @@
    "recipient": "Global / multi-country",
    "sector": "Medical research",
    "ai_category": "other",
-   "usd": 5568143,
+   "usd": 5573308,
    "year": 2026,
    "source": "IATI",
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-301542-407",
@@ -1247,7 +1230,7 @@
     {
      "name": "Global / multi-country",
      "iso3": null,
-     "usd": 5568143
+     "usd": 5573308
     }
    ]
   },
@@ -2031,25 +2014,6 @@
    ]
   },
   {
-   "id": "DAC-1601-INV-078558",
-   "title": "Support for IndiaAI Mission",
-   "donor": "Gates Foundation",
-   "recipient": "India",
-   "sector": "ICT",
-   "ai_category": "capacity_building",
-   "usd": 1791714,
-   "year": 2024,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-078558",
-   "allocations": [
-    {
-     "name": "India",
-     "iso3": "IND",
-     "usd": 1791714
-    }
-   ]
-  },
-  {
    "id": "CRS-2024-6232997",
    "title": "RNA layer model development",
    "donor": "Gates Foundation",
@@ -2673,30 +2637,6 @@
      "name": "South Africa",
      "iso3": "ZAF",
      "usd": 1079530
-    }
-   ]
-  },
-  {
-   "id": "41AAA-24382-001",
-   "title": "Support to Advisory Body on Artificial Intelligence for the Office of the UN Secretary General\u2019s Special Envoy on Technology",
-   "donor": "United Nations Office for Project Services (UNOPS)",
-   "recipient": "2 countries",
-   "sector": "ICT",
-   "ai_category": "governance_policy",
-   "usd": 1075934,
-   "year": 2023,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-001",
-   "allocations": [
-    {
-     "name": "US",
-     "iso3": "US",
-     "usd": 852545
-    },
-    {
-     "name": "CH",
-     "iso3": "CH",
-     "usd": 223389
     }
    ]
   },
@@ -5753,6 +5693,25 @@
    ]
   },
   {
+   "id": "GB-GOV-1-400199-413",
+   "title": "Southern Africa Bilateral - Building Sustainable AI Innovation Hubs",
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "South Africa",
+   "sector": "ICT",
+   "ai_category": "infrastructure_compute",
+   "usd": 185777,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400199-413",
+   "allocations": [
+    {
+     "name": "South Africa",
+     "iso3": "ZAF",
+     "usd": 185777
+    }
+   ]
+  },
+  {
    "id": "DAC-1601-INV-097296",
    "title": "Ethics guidance for AI health innovators in Africa and India",
    "donor": "Gates Foundation",
@@ -5768,25 +5727,6 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 185633
-    }
-   ]
-  },
-  {
-   "id": "GB-GOV-1-400199-413",
-   "title": "Southern Africa Bilateral - Building Sustainable AI Innovation Hubs",
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "South Africa",
-   "sector": "ICT",
-   "ai_category": "infrastructure_compute",
-   "usd": 185604,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400199-413",
-   "allocations": [
-    {
-     "name": "South Africa",
-     "iso3": "ZAF",
-     "usd": 185604
     }
    ]
   },
@@ -6728,7 +6668,7 @@
    "recipient": "Global / multi-country",
    "sector": "ICT",
    "ai_category": "governance_policy",
-   "usd": 108313,
+   "usd": 108414,
    "year": 2026,
    "source": "IATI",
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400101-410",
@@ -6736,7 +6676,7 @@
     {
      "name": "Global / multi-country",
      "iso3": null,
-     "usd": 108313
+     "usd": 108414
     }
    ]
   },
@@ -7286,6 +7226,11 @@
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-091732",
    "allocations": [
     {
+     "name": "Chad",
+     "iso3": "TCD",
+     "usd": 9284
+    },
+    {
      "name": "Dem. Rep. Congo",
      "iso3": "COD",
      "usd": 23211
@@ -7309,11 +7254,6 @@
      "name": "Rwanda",
      "iso3": "RWA",
      "usd": 23211
-    },
-    {
-     "name": "Chad",
-     "iso3": "TCD",
-     "usd": 9284
     }
    ]
   },
