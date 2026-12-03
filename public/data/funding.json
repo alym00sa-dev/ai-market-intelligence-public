@@ -1,11 +1,11 @@
 {
- "built_at": 1796184798,
+ "built_at": 1796287900,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 532021369,
-  "activities": 542,
-  "donors": 62,
-  "recipients": 69,
+  "usd": 537131461,
+  "activities": 546,
+  "donors": 63,
+  "recipients": 74,
   "year_min": 2023,
   "year_max": 2026
  },
@@ -69,6 +69,12 @@
    "iso3": "PHL",
    "usd": 4019664,
    "activities": 5
+  },
+  {
+   "name": "FI",
+   "iso3": "FI",
+   "usd": 3892526,
+   "activities": 1
   },
   {
    "name": "Rwanda",
@@ -153,6 +159,12 @@
    "iso3": "UGA",
    "usd": 826206,
    "activities": 7
+  },
+  {
+   "name": "US",
+   "iso3": "US",
+   "usd": 711563,
+   "activities": 3
   },
   {
    "name": "Ghana",
@@ -245,6 +257,12 @@
    "activities": 2
   },
   {
+   "name": "DK",
+   "iso3": "DK",
+   "usd": 202263,
+   "activities": 1
+  },
+  {
    "name": "Malaysia",
    "iso3": null,
    "usd": 194243,
@@ -267,6 +285,18 @@
    "iso3": "LBN",
    "usd": 155473,
    "activities": 3
+  },
+  {
+   "name": "CH",
+   "iso3": "CH",
+   "usd": 152205,
+   "activities": 3
+  },
+  {
+   "name": "ES",
+   "iso3": "ES",
+   "usd": 151535,
+   "activities": 1
   },
   {
    "name": "Jamaica",
@@ -513,6 +543,11 @@
    "activities": 3
   },
   {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "usd": 5110092,
+   "activities": 4
+  },
+  {
    "donor": "Good Ventures Foundation",
    "usd": 3308500,
    "activities": 3
@@ -746,7 +781,7 @@
  "by_sector": [
   {
    "code": "governance_policy",
-   "usd": 160840993
+   "usd": 165951085
   },
   {
    "code": "research",
@@ -788,7 +823,7 @@
  "by_year": [
   {
    "year": 2023,
-   "usd": 146072355
+   "usd": 149964881
   },
   {
    "year": 2024,
@@ -796,11 +831,11 @@
   },
   {
    "year": 2025,
-   "usd": 27787501
+   "usd": 27976484
   },
   {
    "year": 2026,
-   "usd": 8365160
+   "usd": 9393743
   }
  ],
  "flows": [
@@ -910,6 +945,11 @@
    "usd": 3927561
   },
   {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "FI",
+   "usd": 3892526
+  },
+  {
    "donor": "Gates Foundation",
    "recipient": "South Africa",
    "usd": 3786791
@@ -998,11 +1038,6 @@
    "donor": "Wellcome Trust",
    "recipient": "Senegal",
    "usd": 1544186
-  },
-  {
-   "donor": "United States",
-   "recipient": "Malawi",
-   "usd": 1524967
   }
  ],
  "activities": [
@@ -1459,6 +1494,25 @@
      "name": "Philippines",
      "iso3": "PHL",
      "usd": 3931821
+    }
+   ]
+  },
+  {
+   "id": "41AAA-23073-002",
+   "title": "UN Futures Lab Global Hub",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "FI",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 3892526,
+   "year": 2023,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23073-002",
+   "allocations": [
+    {
+     "name": "FI",
+     "iso3": "FI",
+     "usd": 3892526
     }
    ]
   },
@@ -3127,6 +3181,40 @@
    ]
   },
   {
+   "id": "41AAA-24382-005",
+   "title": "Support to Office of the UN SG\u2019s Special Envoy on Technology: AI Governance for Humanity Lab Initiative Operations",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "4 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 755652,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-005",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 376374
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 25481
+    },
+    {
+     "name": "ES",
+     "iso3": "ES",
+     "usd": 151535
+    },
+    {
+     "name": "DK",
+     "iso3": "DK",
+     "usd": 202263
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6149492",
    "title": "Digital and Artificial Intelligence Solutions for the Agriculture, Natural Resources, and Rural Development Sector",
    "donor": "Asian Development Bank",
@@ -4515,6 +4603,30 @@
    ]
   },
   {
+   "id": "41AAA-24382-007",
+   "title": "Support to Office of the UN SG\u2019s Special Envoy on Technology: AI Scientific Panel",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 272931,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-007",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 193132
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 79799
+    }
+   ]
+  },
+  {
    "id": "CRS-2023-5876038",
    "title": "RORI - AI personalised education",
    "donor": "German Postcode Lottery",
@@ -5613,6 +5725,30 @@
      "name": "Uganda",
      "iso3": "UGA",
      "usd": 190000
+    }
+   ]
+  },
+  {
+   "id": "41AAA-23073-004",
+   "title": "UN Futures Lab Network (UNU)",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 188983,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23073-004",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 142058
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 46925
     }
    ]
   },
