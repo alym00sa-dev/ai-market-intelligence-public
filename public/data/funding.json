@@ -1,11 +1,11 @@
 {
- "built_at": 1796287900,
+ "built_at": 1796399236,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 537131461,
-  "activities": 546,
+  "usd": 548589152,
+  "activities": 560,
   "donors": 63,
-  "recipients": 74,
+  "recipients": 79,
   "year_min": 2023,
   "year_max": 2026
  },
@@ -41,6 +41,18 @@
    "activities": 24
   },
   {
+   "name": "UZ",
+   "iso3": "UZ",
+   "usd": 12645933,
+   "activities": 1
+  },
+  {
+   "name": "Indonesia",
+   "iso3": "IDN",
+   "usd": 7918257,
+   "activities": 10
+  },
+  {
    "name": "Turkey",
    "iso3": null,
    "usd": 7736709,
@@ -53,12 +65,6 @@
    "activities": 18
   },
   {
-   "name": "Indonesia",
-   "iso3": "IDN",
-   "usd": 5946532,
-   "activities": 9
-  },
-  {
    "name": "Zimbabwe",
    "iso3": "ZWE",
    "usd": 4107988,
@@ -67,14 +73,8 @@
   {
    "name": "Philippines",
    "iso3": "PHL",
-   "usd": 4019664,
-   "activities": 5
-  },
-  {
-   "name": "FI",
-   "iso3": "FI",
-   "usd": 3892526,
-   "activities": 1
+   "usd": 4027993,
+   "activities": 6
   },
   {
    "name": "Rwanda",
@@ -97,8 +97,8 @@
   {
    "name": "Bangladesh",
    "iso3": "BGD",
-   "usd": 2090016,
-   "activities": 8
+   "usd": 2098345,
+   "activities": 9
   },
   {
    "name": "Senegal",
@@ -125,16 +125,16 @@
    "activities": 2
   },
   {
+   "name": "Vietnam",
+   "iso3": "VNM",
+   "usd": 1475453,
+   "activities": 17
+  },
+  {
    "name": "Brazil",
    "iso3": "BRA",
    "usd": 1443837,
    "activities": 8
-  },
-  {
-   "name": "Vietnam",
-   "iso3": "VNM",
-   "usd": 1332660,
-   "activities": 15
   },
   {
    "name": "Colombia",
@@ -149,6 +149,12 @@
    "activities": 1
   },
   {
+   "name": "US",
+   "iso3": "US",
+   "usd": 1097364,
+   "activities": 4
+  },
+  {
    "name": "Ethiopia",
    "iso3": "ETH",
    "usd": 865906,
@@ -159,12 +165,6 @@
    "iso3": "UGA",
    "usd": 826206,
    "activities": 7
-  },
-  {
-   "name": "US",
-   "iso3": "US",
-   "usd": 711563,
-   "activities": 3
   },
   {
    "name": "Ghana",
@@ -191,15 +191,15 @@
    "activities": 4
   },
   {
+   "name": "Sri Lanka",
+   "iso3": "LKA",
+   "usd": 548400,
+   "activities": 6
+  },
+  {
    "name": "Egypt",
    "iso3": "EGY",
    "usd": 546306,
-   "activities": 5
-  },
-  {
-   "name": "Sri Lanka",
-   "iso3": "LKA",
-   "usd": 540071,
    "activities": 5
   },
   {
@@ -217,8 +217,8 @@
   {
    "name": "Pakistan",
    "iso3": "PAK",
-   "usd": 377462,
-   "activities": 6
+   "usd": 385791,
+   "activities": 7
   },
   {
    "name": "Peru",
@@ -245,6 +245,12 @@
    "activities": 2
   },
   {
+   "name": "CH",
+   "iso3": "CH",
+   "usd": 247814,
+   "activities": 3
+  },
+  {
    "name": "Paraguay",
    "iso3": null,
    "usd": 226218,
@@ -259,7 +265,7 @@
   {
    "name": "DK",
    "iso3": "DK",
-   "usd": 202263,
+   "usd": 207366,
    "activities": 1
   },
   {
@@ -281,22 +287,16 @@
    "activities": 2
   },
   {
+   "name": "ES",
+   "iso3": "ES",
+   "usd": 171499,
+   "activities": 1
+  },
+  {
    "name": "Lebanon",
    "iso3": "LBN",
    "usd": 155473,
    "activities": 3
-  },
-  {
-   "name": "CH",
-   "iso3": "CH",
-   "usd": 152205,
-   "activities": 3
-  },
-  {
-   "name": "ES",
-   "iso3": "ES",
-   "usd": 151535,
-   "activities": 1
   },
   {
    "name": "Jamaica",
@@ -347,6 +347,12 @@
    "activities": 3
   },
   {
+   "name": "Cambodia",
+   "iso3": "KHM",
+   "usd": 38285,
+   "activities": 4
+  },
+  {
    "name": "Zambia",
    "iso3": "ZMB",
    "usd": 36890,
@@ -363,12 +369,6 @@
    "iso3": null,
    "usd": 30986,
    "activities": 1
-  },
-  {
-   "name": "Cambodia",
-   "iso3": "KHM",
-   "usd": 29956,
-   "activities": 3
   },
   {
    "name": "Dem. Rep. Congo",
@@ -407,12 +407,6 @@
    "activities": 1
   },
   {
-   "name": "Chad",
-   "iso3": "TCD",
-   "usd": 9284,
-   "activities": 1
-  },
-  {
    "name": "Central African Rep.",
    "iso3": "CAF",
    "usd": 9284,
@@ -421,6 +415,12 @@
   {
    "name": "Gabon",
    "iso3": "GAB",
+   "usd": 9284,
+   "activities": 1
+  },
+  {
+   "name": "Chad",
+   "iso3": "TCD",
    "usd": 9284,
    "activities": 1
   },
@@ -434,6 +434,36 @@
    "name": "Myanmar",
    "iso3": null,
    "usd": 8381,
+   "activities": 1
+  },
+  {
+   "name": "LA",
+   "iso3": "LA",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "MY",
+   "iso3": "MY",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "MN",
+   "iso3": "MN",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "KZ",
+   "iso3": "KZ",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "KG",
+   "iso3": "KG",
+   "usd": 8329,
    "activities": 1
   },
   {
@@ -508,6 +538,11 @@
    "activities": 3
   },
   {
+   "donor": "Office for Government Policy Coordination",
+   "usd": 12909138,
+   "activities": 14
+  },
+  {
    "donor": "Korea",
    "usd": 9523067,
    "activities": 17
@@ -544,8 +579,8 @@
   },
   {
    "donor": "United Nations Office for Project Services (UNOPS)",
-   "usd": 5110092,
-   "activities": 4
+   "usd": 3695767,
+   "activities": 5
   },
   {
    "donor": "Good Ventures Foundation",
@@ -713,11 +748,6 @@
    "activities": 3
   },
   {
-   "donor": "Office for Government Policy Coordination",
-   "usd": 37122,
-   "activities": 1
-  },
-  {
    "donor": "Netherlands Enterprise Agency",
    "usd": 35640,
    "activities": 1
@@ -781,7 +811,7 @@
  "by_sector": [
   {
    "code": "governance_policy",
-   "usd": 165951085
+   "usd": 162565035
   },
   {
    "code": "research",
@@ -797,19 +827,19 @@
   },
   {
    "code": "agriculture_ai",
-   "usd": 45674858
+   "usd": 45693365
+  },
+  {
+   "code": "capacity_building",
+   "usd": 28153716
   },
   {
    "code": "data_systems",
-   "usd": 18876453
+   "usd": 20848178
   },
   {
    "code": "financial_inclusion",
    "usd": 16548269
-  },
-  {
-   "code": "capacity_building",
-   "usd": 15300207
   },
   {
    "code": "other",
@@ -823,19 +853,19 @@
  "by_year": [
   {
    "year": 2023,
-   "usd": 149964881
+   "usd": 146072355
   },
   {
    "year": 2024,
-   "usd": 349796353
+   "usd": 349814860
   },
   {
    "year": 2025,
-   "usd": 27976484
+   "usd": 30655664
   },
   {
    "year": 2026,
-   "usd": 9393743
+   "usd": 22046273
   }
  ],
  "flows": [
@@ -883,6 +913,11 @@
    "donor": "Gates Foundation",
    "recipient": "Kenya",
    "usd": 14654715
+  },
+  {
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "UZ",
+   "usd": 12645933
   },
   {
    "donor": "United States",
@@ -945,11 +980,6 @@
    "usd": 3927561
   },
   {
-   "donor": "United Nations Office for Project Services (UNOPS)",
-   "recipient": "FI",
-   "usd": 3892526
-  },
-  {
    "donor": "Gates Foundation",
    "recipient": "South Africa",
    "usd": 3786791
@@ -1005,6 +1035,11 @@
    "usd": 2100000
   },
   {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "Indonesia",
+   "usd": 1971725
+  },
+  {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
    "recipient": "Zimbabwe",
    "usd": 1952802
@@ -1033,11 +1068,6 @@
    "donor": "Korea",
    "recipient": "Kazakhstan",
    "usd": 1602365
-  },
-  {
-   "donor": "Wellcome Trust",
-   "recipient": "Senegal",
-   "usd": 1544186
   }
  ],
  "activities": [
@@ -1152,6 +1182,25 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 17516029
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026010100027",
+   "title": "Project for Building an Environment for AI-based Legal Service and Capacity Development in the Republic of Uzbekistan",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "UZ",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 12645933,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026010100027",
+   "allocations": [
+    {
+     "name": "UZ",
+     "iso3": "UZ",
+     "usd": 12645933
     }
    ]
   },
@@ -1494,25 +1543,6 @@
      "name": "Philippines",
      "iso3": "PHL",
      "usd": 3931821
-    }
-   ]
-  },
-  {
-   "id": "41AAA-23073-002",
-   "title": "UN Futures Lab Global Hub",
-   "donor": "United Nations Office for Project Services (UNOPS)",
-   "recipient": "FI",
-   "sector": "ICT",
-   "ai_category": "governance_policy",
-   "usd": 3892526,
-   "year": 2023,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23073-002",
-   "allocations": [
-    {
-     "name": "FI",
-     "iso3": "FI",
-     "usd": 3892526
     }
    ]
   },
@@ -1969,6 +1999,25 @@
      "name": "Iraq",
      "iso3": null,
      "usd": 2100000
+    }
+   ]
+  },
+  {
+   "id": "41AAA-23316-005",
+   "title": "Support for the Data Insights for Social & Humanitarian Action Initiative (DISHA)",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "Indonesia",
+   "sector": "ICT",
+   "ai_category": "data_systems",
+   "usd": 1971725,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23316-005",
+   "allocations": [
+    {
+     "name": "Indonesia",
+     "iso3": "IDN",
+     "usd": 1971725
     }
    ]
   },
@@ -3105,6 +3154,40 @@
    ]
   },
   {
+   "id": "41AAA-24382-005",
+   "title": "Support to Office of the UN SG\u2019s Special Envoy on Technology: AI Governance for Humanity Lab Initiative Operations",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "4 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 824515,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-005",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 413082
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 32568
+    },
+    {
+     "name": "ES",
+     "iso3": "ES",
+     "usd": 171499
+    },
+    {
+     "name": "DK",
+     "iso3": "DK",
+     "usd": 207366
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6236135",
    "title": "Support for Center for Responsible AI (CeRAI) at IIT Madras",
    "donor": "Gates Foundation",
@@ -3181,40 +3264,6 @@
    ]
   },
   {
-   "id": "41AAA-24382-005",
-   "title": "Support to Office of the UN SG\u2019s Special Envoy on Technology: AI Governance for Humanity Lab Initiative Operations",
-   "donor": "United Nations Office for Project Services (UNOPS)",
-   "recipient": "4 countries",
-   "sector": "ICT",
-   "ai_category": "governance_policy",
-   "usd": 755652,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-005",
-   "allocations": [
-    {
-     "name": "US",
-     "iso3": "US",
-     "usd": 376374
-    },
-    {
-     "name": "CH",
-     "iso3": "CH",
-     "usd": 25481
-    },
-    {
-     "name": "ES",
-     "iso3": "ES",
-     "usd": 151535
-    },
-    {
-     "name": "DK",
-     "iso3": "DK",
-     "usd": 202263
-    }
-   ]
-  },
-  {
    "id": "CRS-2024-6149492",
    "title": "Digital and Artificial Intelligence Solutions for the Agriculture, Natural Resources, and Rural Development Sector",
    "donor": "Asian Development Bank",
@@ -3287,6 +3336,30 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 730704
+    }
+   ]
+  },
+  {
+   "id": "41AAA-24382-004",
+   "title": "Global Cooperation on AI Governance",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 705799,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-004",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 537889
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 167910
     }
    ]
   },
@@ -4603,30 +4676,6 @@
    ]
   },
   {
-   "id": "41AAA-24382-007",
-   "title": "Support to Office of the UN SG\u2019s Special Envoy on Technology: AI Scientific Panel",
-   "donor": "United Nations Office for Project Services (UNOPS)",
-   "recipient": "2 countries",
-   "sector": "ICT",
-   "ai_category": "governance_policy",
-   "usd": 272931,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-007",
-   "allocations": [
-    {
-     "name": "US",
-     "iso3": "US",
-     "usd": 193132
-    },
-    {
-     "name": "CH",
-     "iso3": "CH",
-     "usd": 79799
-    }
-   ]
-  },
-  {
    "id": "CRS-2023-5876038",
    "title": "RORI - AI personalised education",
    "donor": "German Postcode Lottery",
@@ -5710,6 +5759,30 @@
    ]
   },
   {
+   "id": "41AAA-23073-004",
+   "title": "UN Futures Lab Network (UNU)",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 190639,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23073-004",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 143303
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 47336
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6242037",
    "title": "for practical and resilient data systems in Uganda?s new cities",
    "donor": "William and Flora Hewlett Foundation",
@@ -5725,30 +5798,6 @@
      "name": "Uganda",
      "iso3": "UGA",
      "usd": 190000
-    }
-   ]
-  },
-  {
-   "id": "41AAA-23073-004",
-   "title": "UN Futures Lab Network (UNU)",
-   "donor": "United Nations Office for Project Services (UNOPS)",
-   "recipient": "2 countries",
-   "sector": "ICT",
-   "ai_category": "governance_policy",
-   "usd": 188983,
-   "year": 2025,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23073-004",
-   "allocations": [
-    {
-     "name": "US",
-     "iso3": "US",
-     "usd": 142058
-    },
-    {
-     "name": "CH",
-     "iso3": "CH",
-     "usd": 46925
     }
    ]
   },
@@ -6722,6 +6771,25 @@
    ]
   },
   {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101736000",
+   "title": "Capacity Building on Transnational and Emerging Crime Response for the Ministry of Public Security in Vietnam(2026)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Vietnam",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 115957,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101736000",
+   "allocations": [
+    {
+     "name": "Vietnam",
+     "iso3": "VNM",
+     "usd": 115957
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6235213",
    "title": "SAHPRA AI Proof of Concept and Planning Grant",
    "donor": "Gates Foundation",
@@ -7362,11 +7430,6 @@
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-091732",
    "allocations": [
     {
-     "name": "Chad",
-     "iso3": "TCD",
-     "usd": 9284
-    },
-    {
      "name": "Dem. Rep. Congo",
      "iso3": "COD",
      "usd": 23211
@@ -7390,6 +7453,11 @@
      "name": "Rwanda",
      "iso3": "RWA",
      "usd": 23211
+    },
+    {
+     "name": "Chad",
+     "iso3": "TCD",
+     "usd": 9284
     }
    ]
   },
@@ -8363,6 +8431,25 @@
    ]
   },
   {
+   "id": "KR-GOV-010-KR-GOV-051-2024070100870",
+   "title": "Bio-capsules and AI solutions to improve Vietnamese livestock industry productivity(Seed1/2024-2026/300million)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Vietnam",
+   "sector": "Agricultural research",
+   "ai_category": "agriculture_ai",
+   "usd": 55629,
+   "year": 2024,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2024070100870",
+   "allocations": [
+    {
+     "name": "Vietnam",
+     "iso3": "VNM",
+     "usd": 55629
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-5880399",
    "title": "ED-A research training programme on Machine Learning for climate change mitigation in buildings",
    "donor": "Belgium",
@@ -9005,25 +9092,6 @@
      "name": "Ecuador",
      "iso3": null,
      "usd": 39617
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2024070100870",
-   "title": "Bio-capsules and AI solutions to improve Vietnamese livestock industry productivity(Seed1/2024-2026/300million)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Vietnam",
-   "sector": "Agricultural research",
-   "ai_category": "agriculture_ai",
-   "usd": 37122,
-   "year": 2024,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2024070100870",
-   "allocations": [
-    {
-     "name": "Vietnam",
-     "iso3": "VNM",
-     "usd": 37122
     }
    ]
   },
@@ -10624,6 +10692,215 @@
    ]
   },
   {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821000",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Bangladesh",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821000",
+   "allocations": [
+    {
+     "name": "Bangladesh",
+     "iso3": "BGD",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821001",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Cambodia",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821001",
+   "allocations": [
+    {
+     "name": "Cambodia",
+     "iso3": "KHM",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821002",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "LA",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821002",
+   "allocations": [
+    {
+     "name": "LA",
+     "iso3": "LA",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821003",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "MY",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821003",
+   "allocations": [
+    {
+     "name": "MY",
+     "iso3": "MY",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821004",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "MN",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821004",
+   "allocations": [
+    {
+     "name": "MN",
+     "iso3": "MN",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821005",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Pakistan",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821005",
+   "allocations": [
+    {
+     "name": "Pakistan",
+     "iso3": "PAK",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821006",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Philippines",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821006",
+   "allocations": [
+    {
+     "name": "Philippines",
+     "iso3": "PHL",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821007",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Sri Lanka",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821007",
+   "allocations": [
+    {
+     "name": "Sri Lanka",
+     "iso3": "LKA",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821008",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Vietnam",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821008",
+   "allocations": [
+    {
+     "name": "Vietnam",
+     "iso3": "VNM",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821009",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "KZ",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821009",
+   "allocations": [
+    {
+     "name": "KZ",
+     "iso3": "KZ",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821010",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "KG",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821010",
+   "allocations": [
+    {
+     "name": "KG",
+     "iso3": "KG",
+     "usd": 8329
+    }
+   ]
+  },
+  {
    "id": "CRS-2023-5634134",
    "title": "Global Index for Responsible Artificial Intelligence \u2013 Capacity building / Indice mondial de l'intelligence artificielle responsable \u2013 Renforcement des capacit\u00e9s",
    "donor": "Canada",
@@ -11039,6 +11316,25 @@
      "name": "Brazil",
      "iso3": "BRA",
      "usd": 3245
+    }
+   ]
+  },
+  {
+   "id": "41AAA-24382-008",
+   "title": "Support to Office of the UN SG\u2019s Special Envoy on Technology: the Global Dialogue on Artificial Intelligence Governance",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "US",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 3089,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-008",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 3089
     }
    ]
   },
@@ -11530,6 +11826,25 @@
    ]
   },
   {
+   "id": "GB-GOV-1-400868",
+   "title": "AI for Development Science Breakthroughs",
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "Global / multi-country",
+   "sector": "Medical research",
+   "ai_category": "research",
+   "usd": 0,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400868",
+   "allocations": [
+    {
+     "name": "Global / multi-country",
+     "iso3": null,
+     "usd": 0
+    }
+   ]
+  },
+  {
    "id": "GB-GOV-1-400191-402",
    "title": "Programme Management Support for AI for Development: Responsible AI, Empowering People (\u2018AI4D\u2019)",
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
@@ -11578,25 +11893,6 @@
    "year": 2024,
    "source": "IATI",
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400191",
-   "allocations": [
-    {
-     "name": "Global / multi-country",
-     "iso3": null,
-     "usd": 0
-    }
-   ]
-  },
-  {
-   "id": "GB-GOV-1-400868",
-   "title": "AI for Development Science Breakthroughs",
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Global / multi-country",
-   "sector": "Medical research",
-   "ai_category": "research",
-   "usd": 0,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400868",
    "allocations": [
     {
      "name": "Global / multi-country",

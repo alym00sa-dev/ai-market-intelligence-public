@@ -5946,5 +5946,57 @@
  "GB-GOV-1-400199-413": {
   "ai": true,
   "category": "infrastructure_compute"
+ },
+ "KR-GOV-010-KR-GOV-051-2026010100027": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101736000": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821000": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821001": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821002": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821003": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821004": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821005": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821006": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821007": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821008": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821009": {
+  "ai": true,
+  "category": "capacity_building"
+ },
+ "KR-GOV-010-KR-GOV-051-2026040101821010": {
+  "ai": true,
+  "category": "capacity_building"
  }
 }
