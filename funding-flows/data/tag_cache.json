@@ -5998,5 +5998,9 @@
  "KR-GOV-010-KR-GOV-051-2026040101821010": {
   "ai": true,
   "category": "capacity_building"
+ },
+ "XI-IATI-EC_INTPA-2025-ACT-63035": {
+  "ai": false,
+  "category": "other"
  }
 }
