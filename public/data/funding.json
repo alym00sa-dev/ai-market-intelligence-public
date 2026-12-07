@@ -1,5 +1,5 @@
 {
- "built_at": 1796573770,
+ "built_at": 1796676028,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
   "usd": 546685099,
@@ -2784,29 +2784,9 @@
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-081890",
    "allocations": [
     {
-     "name": "Ethiopia",
-     "iso3": "ETH",
-     "usd": 110671
-    },
-    {
-     "name": "Kenya",
-     "iso3": "KEN",
-     "usd": 393496
-    },
-    {
-     "name": "Nigeria",
-     "iso3": "NGA",
-     "usd": 135264
-    },
-    {
-     "name": "Rwanda",
-     "iso3": "RWA",
-     "usd": 233639
-    },
-    {
-     "name": "Senegal",
-     "iso3": "SEN",
-     "usd": 61484
+     "name": "Zambia",
+     "iso3": "ZMB",
+     "usd": 36890
     },
     {
      "name": "South Africa",
@@ -2814,9 +2794,29 @@
      "usd": 73781
     },
     {
-     "name": "Zambia",
-     "iso3": "ZMB",
-     "usd": 36890
+     "name": "Senegal",
+     "iso3": "SEN",
+     "usd": 61484
+    },
+    {
+     "name": "Rwanda",
+     "iso3": "RWA",
+     "usd": 233639
+    },
+    {
+     "name": "Nigeria",
+     "iso3": "NGA",
+     "usd": 135264
+    },
+    {
+     "name": "Kenya",
+     "iso3": "KEN",
+     "usd": 393496
+    },
+    {
+     "name": "Ethiopia",
+     "iso3": "ETH",
+     "usd": 110671
     }
    ]
   },
