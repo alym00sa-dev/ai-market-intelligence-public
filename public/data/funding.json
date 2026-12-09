@@ -1,11 +1,11 @@
 {
- "built_at": 1796757962,
+ "built_at": 1796854499,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 546685099,
-  "activities": 556,
+  "usd": 546477523,
+  "activities": 544,
   "donors": 62,
-  "recipients": 75,
+  "recipients": 70,
   "year_min": 2023,
   "year_max": 2026
  },
@@ -73,8 +73,8 @@
   {
    "name": "Philippines",
    "iso3": "PHL",
-   "usd": 4027993,
-   "activities": 6
+   "usd": 4019664,
+   "activities": 5
   },
   {
    "name": "Rwanda",
@@ -97,8 +97,8 @@
   {
    "name": "Bangladesh",
    "iso3": "BGD",
-   "usd": 2098345,
-   "activities": 9
+   "usd": 2090016,
+   "activities": 8
   },
   {
    "name": "Senegal",
@@ -125,16 +125,16 @@
    "activities": 2
   },
   {
-   "name": "Vietnam",
-   "iso3": "VNM",
-   "usd": 1475453,
-   "activities": 17
-  },
-  {
    "name": "Brazil",
    "iso3": "BRA",
    "usd": 1443837,
    "activities": 8
+  },
+  {
+   "name": "Vietnam",
+   "iso3": "VNM",
+   "usd": 1351167,
+   "activities": 15
   },
   {
    "name": "Colombia",
@@ -185,15 +185,15 @@
    "activities": 4
   },
   {
-   "name": "Sri Lanka",
-   "iso3": "LKA",
-   "usd": 548400,
-   "activities": 6
-  },
-  {
    "name": "Egypt",
    "iso3": "EGY",
    "usd": 546306,
+   "activities": 5
+  },
+  {
+   "name": "Sri Lanka",
+   "iso3": "LKA",
+   "usd": 540071,
    "activities": 5
   },
   {
@@ -211,8 +211,8 @@
   {
    "name": "Pakistan",
    "iso3": "PAK",
-   "usd": 385791,
-   "activities": 7
+   "usd": 377462,
+   "activities": 6
   },
   {
    "name": "Peru",
@@ -323,12 +323,6 @@
    "activities": 3
   },
   {
-   "name": "Cambodia",
-   "iso3": "KHM",
-   "usd": 38285,
-   "activities": 4
-  },
-  {
    "name": "Zambia",
    "iso3": "ZMB",
    "usd": 36890,
@@ -345,6 +339,12 @@
    "iso3": null,
    "usd": 30986,
    "activities": 1
+  },
+  {
+   "name": "Cambodia",
+   "iso3": "KHM",
+   "usd": 29956,
+   "activities": 3
   },
   {
    "name": "Dem. Rep. Congo",
@@ -410,36 +410,6 @@
    "name": "Myanmar",
    "iso3": null,
    "usd": 8381,
-   "activities": 1
-  },
-  {
-   "name": "LA",
-   "iso3": "LA",
-   "usd": 8329,
-   "activities": 1
-  },
-  {
-   "name": "MY",
-   "iso3": "MY",
-   "usd": 8329,
-   "activities": 1
-  },
-  {
-   "name": "MN",
-   "iso3": "MN",
-   "usd": 8329,
-   "activities": 1
-  },
-  {
-   "name": "KZ",
-   "iso3": "KZ",
-   "usd": 8329,
-   "activities": 1
-  },
-  {
-   "name": "KG",
-   "iso3": "KG",
-   "usd": 8329,
    "activities": 1
   },
   {
@@ -515,8 +485,8 @@
   },
   {
    "donor": "Office for Government Policy Coordination",
-   "usd": 12909138,
-   "activities": 14
+   "usd": 12701562,
+   "activities": 2
   },
   {
    "donor": "Korea",
@@ -802,7 +772,7 @@
   },
   {
    "code": "capacity_building",
-   "usd": 29945430
+   "usd": 29737854
   },
   {
    "code": "data_systems",
@@ -836,7 +806,7 @@
   },
   {
    "year": 2026,
-   "usd": 21218669
+   "usd": 21011093
   }
  ],
  "flows": [
@@ -6660,25 +6630,6 @@
    ]
   },
   {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101736000",
-   "title": "Capacity Building on Transnational and Emerging Crime Response for the Ministry of Public Security in Vietnam(2026)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Vietnam",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 115957,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101736000",
-   "allocations": [
-    {
-     "name": "Vietnam",
-     "iso3": "VNM",
-     "usd": 115957
-    }
-   ]
-  },
-  {
    "id": "CRS-2024-6235213",
    "title": "SAHPRA AI Proof of Concept and Planning Grant",
    "donor": "Gates Foundation",
@@ -10577,215 +10528,6 @@
      "name": "Myanmar",
      "iso3": null,
      "usd": 8381
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821000",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Bangladesh",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821000",
-   "allocations": [
-    {
-     "name": "Bangladesh",
-     "iso3": "BGD",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821001",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Cambodia",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821001",
-   "allocations": [
-    {
-     "name": "Cambodia",
-     "iso3": "KHM",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821002",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "LA",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821002",
-   "allocations": [
-    {
-     "name": "LA",
-     "iso3": "LA",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821003",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "MY",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821003",
-   "allocations": [
-    {
-     "name": "MY",
-     "iso3": "MY",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821004",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "MN",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821004",
-   "allocations": [
-    {
-     "name": "MN",
-     "iso3": "MN",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821005",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Pakistan",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821005",
-   "allocations": [
-    {
-     "name": "Pakistan",
-     "iso3": "PAK",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821006",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Philippines",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821006",
-   "allocations": [
-    {
-     "name": "Philippines",
-     "iso3": "PHL",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821007",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Sri Lanka",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821007",
-   "allocations": [
-    {
-     "name": "Sri Lanka",
-     "iso3": "LKA",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821008",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "Vietnam",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821008",
-   "allocations": [
-    {
-     "name": "Vietnam",
-     "iso3": "VNM",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821009",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "KZ",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821009",
-   "allocations": [
-    {
-     "name": "KZ",
-     "iso3": "KZ",
-     "usd": 8329
-    }
-   ]
-  },
-  {
-   "id": "KR-GOV-010-KR-GOV-051-2026040101821010",
-   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
-   "donor": "Office for Government Policy Coordination",
-   "recipient": "KG",
-   "sector": "Public sector policy & admin",
-   "ai_category": "capacity_building",
-   "usd": 8329,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821010",
-   "allocations": [
-    {
-     "name": "KG",
-     "iso3": "KG",
-     "usd": 8329
     }
    ]
   },
