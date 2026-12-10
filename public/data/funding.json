@@ -1,11 +1,11 @@
 {
- "built_at": 1796854499,
+ "built_at": 1796946950,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 546477523,
-  "activities": 544,
+  "usd": 582801368,
+  "activities": 557,
   "donors": 62,
-  "recipients": 70,
+  "recipients": 75,
   "year_min": 2023,
   "year_max": 2026
  },
@@ -27,6 +27,12 @@
    "iso3": "IND",
    "usd": 31796620,
    "activities": 38
+  },
+  {
+   "name": "Ukraine",
+   "iso3": "UKR",
+   "usd": 30258679,
+   "activities": 7
   },
   {
    "name": "Kenya",
@@ -65,6 +71,12 @@
    "activities": 9
   },
   {
+   "name": "Slovakia",
+   "iso3": "SVK",
+   "usd": 5400000,
+   "activities": 1
+  },
+  {
    "name": "Zimbabwe",
    "iso3": "ZWE",
    "usd": 4107988,
@@ -73,20 +85,20 @@
   {
    "name": "Philippines",
    "iso3": "PHL",
-   "usd": 4019664,
-   "activities": 5
+   "usd": 4027993,
+   "activities": 6
+  },
+  {
+   "name": "PL",
+   "iso3": "PL",
+   "usd": 2979995,
+   "activities": 1
   },
   {
    "name": "Rwanda",
    "iso3": "RWA",
    "usd": 2562853,
    "activities": 11
-  },
-  {
-   "name": "Ukraine",
-   "iso3": "UKR",
-   "usd": 2522405,
-   "activities": 6
   },
   {
    "name": "Iraq",
@@ -97,8 +109,8 @@
   {
    "name": "Bangladesh",
    "iso3": "BGD",
-   "usd": 2090016,
-   "activities": 8
+   "usd": 2098345,
+   "activities": 9
   },
   {
    "name": "Senegal",
@@ -125,16 +137,16 @@
    "activities": 2
   },
   {
+   "name": "Vietnam",
+   "iso3": "VNM",
+   "usd": 1475453,
+   "activities": 17
+  },
+  {
    "name": "Brazil",
    "iso3": "BRA",
    "usd": 1443837,
    "activities": 8
-  },
-  {
-   "name": "Vietnam",
-   "iso3": "VNM",
-   "usd": 1351167,
-   "activities": 15
   },
   {
    "name": "Colombia",
@@ -185,15 +197,15 @@
    "activities": 4
   },
   {
+   "name": "Sri Lanka",
+   "iso3": "LKA",
+   "usd": 548400,
+   "activities": 6
+  },
+  {
    "name": "Egypt",
    "iso3": "EGY",
    "usd": 546306,
-   "activities": 5
-  },
-  {
-   "name": "Sri Lanka",
-   "iso3": "LKA",
-   "usd": 540071,
    "activities": 5
   },
   {
@@ -211,8 +223,8 @@
   {
    "name": "Pakistan",
    "iso3": "PAK",
-   "usd": 377462,
-   "activities": 6
+   "usd": 385791,
+   "activities": 7
   },
   {
    "name": "Peru",
@@ -323,6 +335,12 @@
    "activities": 3
   },
   {
+   "name": "Cambodia",
+   "iso3": "KHM",
+   "usd": 38285,
+   "activities": 4
+  },
+  {
    "name": "Zambia",
    "iso3": "ZMB",
    "usd": 36890,
@@ -339,12 +357,6 @@
    "iso3": null,
    "usd": 30986,
    "activities": 1
-  },
-  {
-   "name": "Cambodia",
-   "iso3": "KHM",
-   "usd": 29956,
-   "activities": 3
   },
   {
    "name": "Dem. Rep. Congo",
@@ -413,6 +425,36 @@
    "activities": 1
   },
   {
+   "name": "LA",
+   "iso3": "LA",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "MY",
+   "iso3": "MY",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "MN",
+   "iso3": "MN",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "KZ",
+   "iso3": "KZ",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
+   "name": "KG",
+   "iso3": "KG",
+   "usd": 8329,
+   "activities": 1
+  },
+  {
    "name": "TH",
    "iso3": "TH",
    "usd": 1009,
@@ -422,18 +464,6 @@
    "name": "Tonga",
    "iso3": null,
    "usd": 522,
-   "activities": 1
-  },
-  {
-   "name": "Slovakia",
-   "iso3": "SVK",
-   "usd": 0,
-   "activities": 1
-  },
-  {
-   "name": "PL",
-   "iso3": "PL",
-   "usd": 0,
    "activities": 1
   }
  ],
@@ -469,6 +499,11 @@
    "activities": 26
   },
   {
+   "donor": "European Bank for Reconstruction and Development",
+   "usd": 38370416,
+   "activities": 5
+  },
+  {
    "donor": "United States",
    "usd": 24236377,
    "activities": 31
@@ -485,8 +520,8 @@
   },
   {
    "donor": "Office for Government Policy Coordination",
-   "usd": 12701562,
-   "activities": 2
+   "usd": 12909138,
+   "activities": 14
   },
   {
    "donor": "Korea",
@@ -541,11 +576,6 @@
   {
    "donor": "U.S. Agency for International Development",
    "usd": 2264441,
-   "activities": 4
-  },
-  {
-   "donor": "European Bank for Reconstruction and Development",
-   "usd": 2254147,
    "activities": 4
   },
   {
@@ -764,7 +794,7 @@
   },
   {
    "code": "education_skills",
-   "usd": 58135484
+   "usd": 85871758
   },
   {
    "code": "agriculture_ai",
@@ -772,7 +802,11 @@
   },
   {
    "code": "capacity_building",
-   "usd": 29737854
+   "usd": 29945430
+  },
+  {
+   "code": "other",
+   "usd": 19445123
   },
   {
    "code": "data_systems",
@@ -783,30 +817,26 @@
    "usd": 16548269
   },
   {
-   "code": "other",
-   "usd": 14045123
-  },
-  {
    "code": "infrastructure_compute",
-   "usd": 12980363
+   "usd": 15960358
   }
  ],
  "by_year": [
   {
    "year": 2023,
-   "usd": 146072355
+   "usd": 155198749
   },
   {
    "year": 2024,
-   "usd": 351606574
+   "usd": 357006574
   },
   {
    "year": 2025,
-   "usd": 27787501
+   "usd": 46397381
   },
   {
    "year": 2026,
-   "usd": 21011093
+   "usd": 24198664
   }
  ],
  "flows": [
@@ -839,6 +869,11 @@
    "donor": "United Kingdom",
    "recipient": "Global / multi-country",
    "usd": 33836259
+  },
+  {
+   "donor": "European Bank for Reconstruction and Development",
+   "recipient": "Ukraine",
+   "usd": 29990421
   },
   {
    "donor": "Gates Foundation",
@@ -884,6 +919,11 @@
    "donor": "Spain",
    "recipient": "Turkey",
    "usd": 5407679
+  },
+  {
+   "donor": "European Bank for Reconstruction and Development",
+   "recipient": "Slovakia",
+   "usd": 5400000
   },
   {
    "donor": "Germany",
@@ -941,6 +981,11 @@
    "usd": 2983980
   },
   {
+   "donor": "European Bank for Reconstruction and Development",
+   "recipient": "PL",
+   "usd": 2979995
+  },
+  {
    "donor": "Good Ventures Foundation",
    "recipient": "South Africa",
    "usd": 2911300
@@ -954,11 +999,6 @@
    "donor": "Gates Foundation",
    "recipient": "Rwanda",
    "usd": 2525064
-  },
-  {
-   "donor": "European Bank for Reconstruction and Development",
-   "recipient": "Ukraine",
-   "usd": 2254147
   },
   {
    "donor": "United States",
@@ -999,16 +1039,6 @@
    "donor": "Open Society Foundations",
    "recipient": "Global / multi-country",
    "usd": 1730000
-  },
-  {
-   "donor": "Korea",
-   "recipient": "Kazakhstan",
-   "usd": 1602365
-  },
-  {
-   "donor": "Wellcome Trust",
-   "recipient": "Senegal",
-   "usd": 1544186
   }
  ],
  "activities": [
@@ -1108,6 +1138,25 @@
    ]
   },
   {
+   "id": "XI-IATI-EBRD-57066",
+   "title": "Ukraine edtech Preply USD 20m",
+   "donor": "European Bank for Reconstruction and Development",
+   "recipient": "Ukraine",
+   "sector": "ICT",
+   "ai_category": "education_skills",
+   "usd": 18609880,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=XI-IATI-EBRD-57066",
+   "allocations": [
+    {
+     "name": "Ukraine",
+     "iso3": "UKR",
+     "usd": 18609880
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6155313",
    "title": "Multilateralism and Digitalisation II",
    "donor": "EU Institutions",
@@ -1161,6 +1210,25 @@
      "name": "Kenya",
      "iso3": "KEN",
      "usd": 10835365
+    }
+   ]
+  },
+  {
+   "id": "XI-IATI-EBRD-54896",
+   "title": "RLF - Preply (co-invest)",
+   "donor": "European Bank for Reconstruction and Development",
+   "recipient": "Ukraine",
+   "sector": "ICT",
+   "ai_category": "education_skills",
+   "usd": 9126394,
+   "year": 2023,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=XI-IATI-EBRD-54896",
+   "allocations": [
+    {
+     "name": "Ukraine",
+     "iso3": "UKR",
+     "usd": 9126394
     }
    ]
   },
@@ -1294,6 +1362,25 @@
      "name": "Turkey",
      "iso3": null,
      "usd": 5407679
+    }
+   ]
+  },
+  {
+   "id": "XI-IATI-EBRD-54767",
+   "title": "VCIP-VD - Photoneo",
+   "donor": "European Bank for Reconstruction and Development",
+   "recipient": "Slovakia",
+   "sector": "ICT",
+   "ai_category": "other",
+   "usd": 5400000,
+   "year": 2024,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=XI-IATI-EBRD-54767",
+   "allocations": [
+    {
+     "name": "Slovakia",
+     "iso3": "SVK",
+     "usd": 5400000
     }
    ]
   },
@@ -1674,6 +1761,25 @@
      "name": "Indonesia",
      "iso3": "IDN",
      "usd": 3274886
+    }
+   ]
+  },
+  {
+   "id": "XI-IATI-EBRD-57228",
+   "title": "II - Vidoc Security Lab",
+   "donor": "European Bank for Reconstruction and Development",
+   "recipient": "PL",
+   "sector": "ICT",
+   "ai_category": "infrastructure_compute",
+   "usd": 2979995,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=XI-IATI-EBRD-57228",
+   "allocations": [
+    {
+     "name": "PL",
+     "iso3": "PL",
+     "usd": 2979995
     }
    ]
   },
@@ -6630,6 +6736,25 @@
    ]
   },
   {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101736000",
+   "title": "Capacity Building on Transnational and Emerging Crime Response for the Ministry of Public Security in Vietnam(2026)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Vietnam",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 115957,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101736000",
+   "allocations": [
+    {
+     "name": "Vietnam",
+     "iso3": "VNM",
+     "usd": 115957
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6235213",
    "title": "SAHPRA AI Proof of Concept and Planning Grant",
    "donor": "Gates Foundation",
@@ -10532,6 +10657,215 @@
    ]
   },
   {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821000",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Bangladesh",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821000",
+   "allocations": [
+    {
+     "name": "Bangladesh",
+     "iso3": "BGD",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821001",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Cambodia",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821001",
+   "allocations": [
+    {
+     "name": "Cambodia",
+     "iso3": "KHM",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821002",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "LA",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821002",
+   "allocations": [
+    {
+     "name": "LA",
+     "iso3": "LA",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821003",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "MY",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821003",
+   "allocations": [
+    {
+     "name": "MY",
+     "iso3": "MY",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821004",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "MN",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821004",
+   "allocations": [
+    {
+     "name": "MN",
+     "iso3": "MN",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821005",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Pakistan",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821005",
+   "allocations": [
+    {
+     "name": "Pakistan",
+     "iso3": "PAK",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821006",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Philippines",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821006",
+   "allocations": [
+    {
+     "name": "Philippines",
+     "iso3": "PHL",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821007",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Sri Lanka",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821007",
+   "allocations": [
+    {
+     "name": "Sri Lanka",
+     "iso3": "LKA",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821008",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "Vietnam",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821008",
+   "allocations": [
+    {
+     "name": "Vietnam",
+     "iso3": "VNM",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821009",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "KZ",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821009",
+   "allocations": [
+    {
+     "name": "KZ",
+     "iso3": "KZ",
+     "usd": 8329
+    }
+   ]
+  },
+  {
+   "id": "KR-GOV-010-KR-GOV-051-2026040101821010",
+   "title": "Capacity Building for Immigration Officials on Document Examination in developing countries among Asian Network For Document Examination (ANDEX)",
+   "donor": "Office for Government Policy Coordination",
+   "recipient": "KG",
+   "sector": "Public sector policy & admin",
+   "ai_category": "capacity_building",
+   "usd": 8329,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101821010",
+   "allocations": [
+    {
+     "name": "KG",
+     "iso3": "KG",
+     "usd": 8329
+    }
+   ]
+  },
+  {
    "id": "CRS-2023-5634134",
    "title": "Global Index for Responsible Artificial Intelligence \u2013 Capacity building / Indice mondial de l'intelligence artificielle responsable \u2013 Renforcement des capacit\u00e9s",
    "donor": "Canada",
@@ -11376,63 +11710,6 @@
     {
      "name": "Nepal",
      "iso3": "NPL",
-     "usd": 0
-    }
-   ]
-  },
-  {
-   "id": "XI-IATI-EBRD-54767",
-   "title": "VCIP-VD - Photoneo",
-   "donor": "European Bank for Reconstruction and Development",
-   "recipient": "Slovakia",
-   "sector": "ICT",
-   "ai_category": "other",
-   "usd": 0,
-   "year": 2024,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=XI-IATI-EBRD-54767",
-   "allocations": [
-    {
-     "name": "Slovakia",
-     "iso3": "SVK",
-     "usd": 0
-    }
-   ]
-  },
-  {
-   "id": "XI-IATI-EBRD-54896",
-   "title": "RLF - Preply (co-invest)",
-   "donor": "European Bank for Reconstruction and Development",
-   "recipient": "Ukraine",
-   "sector": "ICT",
-   "ai_category": "education_skills",
-   "usd": 0,
-   "year": 2023,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=XI-IATI-EBRD-54896",
-   "allocations": [
-    {
-     "name": "Ukraine",
-     "iso3": "UKR",
-     "usd": 0
-    }
-   ]
-  },
-  {
-   "id": "XI-IATI-EBRD-57228",
-   "title": "VCIP III - Vidoc Security Lab",
-   "donor": "European Bank for Reconstruction and Development",
-   "recipient": "PL",
-   "sector": "ICT",
-   "ai_category": "infrastructure_compute",
-   "usd": 0,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=XI-IATI-EBRD-57228",
-   "allocations": [
-    {
-     "name": "PL",
-     "iso3": "PL",
      "usd": 0
     }
    ]
