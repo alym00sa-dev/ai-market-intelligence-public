@@ -1,11 +1,11 @@
 {
- "built_at": 1797116397,
+ "built_at": 1797201873,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 582801368,
-  "activities": 557,
-  "donors": 62,
-  "recipients": 75,
+  "usd": 589272992,
+  "activities": 560,
+  "donors": 63,
+  "recipients": 78,
   "year_min": 2023,
   "year_max": 2026
  },
@@ -89,6 +89,12 @@
    "activities": 6
   },
   {
+   "name": "FI",
+   "iso3": "FI",
+   "usd": 3892526,
+   "activities": 1
+  },
+  {
    "name": "PL",
    "iso3": "PL",
    "usd": 2979995,
@@ -117,6 +123,12 @@
    "iso3": "SEN",
    "usd": 2064762,
    "activities": 7
+  },
+  {
+   "name": "US",
+   "iso3": "US",
+   "usd": 2059986,
+   "activities": 2
   },
   {
    "name": "Jordan",
@@ -207,6 +219,12 @@
    "iso3": "EGY",
    "usd": 546306,
    "activities": 5
+  },
+  {
+   "name": "CH",
+   "iso3": "CH",
+   "usd": 519112,
+   "activities": 2
   },
   {
    "name": "Tanzania",
@@ -539,6 +557,11 @@
    "activities": 9
   },
   {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "usd": 6471624,
+   "activities": 3
+  },
+  {
    "donor": "Canada",
    "usd": 5966780,
    "activities": 71
@@ -782,7 +805,7 @@
  "by_sector": [
   {
    "code": "governance_policy",
-   "usd": 160840993
+   "usd": 167312617
   },
   {
    "code": "research",
@@ -824,11 +847,11 @@
  "by_year": [
   {
    "year": 2023,
-   "usd": 155198749
+   "usd": 160172118
   },
   {
    "year": 2024,
-   "usd": 357006574
+   "usd": 358504829
   },
   {
    "year": 2025,
@@ -961,6 +984,11 @@
    "usd": 3927561
   },
   {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "FI",
+   "usd": 3892526
+  },
+  {
    "donor": "Gates Foundation",
    "recipient": "South Africa",
    "usd": 3786791
@@ -1016,6 +1044,11 @@
    "usd": 2100000
   },
   {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "US",
+   "usd": 2059986
+  },
+  {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
    "recipient": "Zimbabwe",
    "usd": 1952802
@@ -1029,16 +1062,6 @@
    "donor": "Wellcome Trust",
    "recipient": "Zimbabwe",
    "usd": 1873373
-  },
-  {
-   "donor": "Gates Foundation",
-   "recipient": "Bangladesh",
-   "usd": 1772660
-  },
-  {
-   "donor": "Open Society Foundations",
-   "recipient": "Global / multi-country",
-   "usd": 1730000
   }
  ],
  "activities": [
@@ -1571,6 +1594,25 @@
      "name": "Philippines",
      "iso3": "PHL",
      "usd": 3931821
+    }
+   ]
+  },
+  {
+   "id": "41AAA-23073-002",
+   "title": "UN Futures Lab Global Hub",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "FI",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 3892526,
+   "year": 2023,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23073-002",
+   "allocations": [
+    {
+     "name": "FI",
+     "iso3": "FI",
+     "usd": 3892526
     }
    ]
   },
@@ -2506,6 +2548,30 @@
    ]
   },
   {
+   "id": "41AAA-24382-002",
+   "title": "Support to Advisory Body on Artificial Intelligence for the Office of the UN Secretary General\u2019s Special Envoy on Technology",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 1498255,
+   "year": 2024,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-002",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 1205796
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 292459
+    }
+   ]
+  },
+  {
    "id": "CRS-2023-5517467",
    "title": "Land use and climate change",
    "donor": "Germany",
@@ -2768,6 +2834,30 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 1100000
+    }
+   ]
+  },
+  {
+   "id": "41AAA-24382-001",
+   "title": "Support to Advisory Body on Artificial Intelligence for the Office of the UN Secretary General\u2019s Special Envoy on Technology",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 1080843,
+   "year": 2023,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-001",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 854190
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 226653
     }
    ]
   },
