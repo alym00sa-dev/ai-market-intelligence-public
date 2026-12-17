@@ -1,8 +1,8 @@
 {
- "built_at": 1797443578,
+ "built_at": 1797516351,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 582593792,
+  "usd": 582705155,
   "activities": 545,
   "donors": 62,
   "recipients": 70,
@@ -233,6 +233,12 @@
    "activities": 5
   },
   {
+   "name": "Nepal",
+   "iso3": "NPL",
+   "usd": 333367,
+   "activities": 2
+  },
+  {
    "name": "Thailand",
    "iso3": null,
    "usd": 324760,
@@ -255,12 +261,6 @@
    "iso3": null,
    "usd": 226218,
    "activities": 1
-  },
-  {
-   "name": "Nepal",
-   "iso3": "NPL",
-   "usd": 222004,
-   "activities": 2
   },
   {
    "name": "Malaysia",
@@ -445,7 +445,7 @@
   },
   {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "usd": 77183672,
+   "usd": 77295035,
    "activities": 18
   },
   {
@@ -752,7 +752,7 @@
  "by_sector": [
   {
    "code": "governance_policy",
-   "usd": 160840993
+   "usd": 160952356
   },
   {
    "code": "research",
@@ -806,7 +806,7 @@
   },
   {
    "year": 2026,
-   "usd": 23991088
+   "usd": 24102451
   }
  ],
  "flows": [
@@ -1014,7 +1014,7 @@
  "activities": [
   {
    "id": "GB-GOV-1-400191-401",
-   "title": "AI4D- International Development Research Centre (IDRC) -Project Funds to support Outputs 1- 5",
+   "title": "AI4D- International Development Research Centre (IDRC) -Project Funds to support Outputs 1- 6",
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
    "recipient": "Global / multi-country",
    "sector": "Medical research",
@@ -6763,6 +6763,25 @@
    ]
   },
   {
+   "id": "GB-GOV-1-400101-414",
+   "title": "Responsible, inclusive and sustainable AI future for Nepal",
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "Nepal",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 111363,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400101-414",
+   "allocations": [
+    {
+     "name": "Nepal",
+     "iso3": "NPL",
+     "usd": 111363
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6235169",
    "title": "AI auscultation development for children under 5",
    "donor": "Gates Foundation",
@@ -11433,25 +11452,6 @@
     {
      "name": "Vietnam",
      "iso3": "VNM",
-     "usd": 0
-    }
-   ]
-  },
-  {
-   "id": "GB-GOV-1-400101-414",
-   "title": "Responsible, inclusive and sustainable AI future for Nepal",
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Nepal",
-   "sector": "ICT",
-   "ai_category": "governance_policy",
-   "usd": 0,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400101-414",
-   "allocations": [
-    {
-     "name": "Nepal",
-     "iso3": "NPL",
      "usd": 0
     }
    ]
