@@ -1,11 +1,11 @@
 {
- "built_at": 1797772160,
+ "built_at": 1797871569,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 582912731,
-  "activities": 557,
-  "donors": 62,
-  "recipients": 75,
+  "usd": 593218243,
+  "activities": 562,
+  "donors": 63,
+  "recipients": 78,
   "year_min": 2023,
   "year_max": 2026
  },
@@ -13,8 +13,8 @@
   {
    "name": "Global / multi-country",
    "iso3": null,
-   "usd": 363678251,
-   "activities": 250
+   "usd": 368300858,
+   "activities": 251
   },
   {
    "name": "Argentina",
@@ -89,6 +89,12 @@
    "activities": 6
   },
   {
+   "name": "FI",
+   "iso3": "FI",
+   "usd": 3892526,
+   "activities": 1
+  },
+  {
    "name": "PL",
    "iso3": "PL",
    "usd": 2979995,
@@ -147,6 +153,12 @@
    "iso3": "BRA",
    "usd": 1443837,
    "activities": 8
+  },
+  {
+   "name": "US",
+   "iso3": "US",
+   "usd": 1395817,
+   "activities": 3
   },
   {
    "name": "Colombia",
@@ -219,6 +231,12 @@
    "iso3": "MLI",
    "usd": 432263,
    "activities": 1
+  },
+  {
+   "name": "CH",
+   "iso3": "CH",
+   "usd": 394562,
+   "activities": 2
   },
   {
    "name": "Pakistan",
@@ -470,8 +488,8 @@
  "by_donor": [
   {
    "donor": "Gates Foundation",
-   "usd": 125260372,
-   "activities": 131
+   "usd": 129882979,
+   "activities": 132
   },
   {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
@@ -547,6 +565,11 @@
    "donor": "Spain",
    "usd": 5813843,
    "activities": 11
+  },
+  {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "usd": 5682905,
+   "activities": 4
   },
   {
    "donor": "William and Flora Hewlett Foundation",
@@ -782,7 +805,7 @@
  "by_sector": [
   {
    "code": "governance_policy",
-   "usd": 160952356
+   "usd": 166635261
   },
   {
    "code": "research",
@@ -790,7 +813,7 @@
   },
   {
    "code": "health_ai",
-   "usd": 88962464
+   "usd": 93585071
   },
   {
    "code": "education_skills",
@@ -824,7 +847,7 @@
  "by_year": [
   {
    "year": 2023,
-   "usd": 155198749
+   "usd": 160172118
   },
   {
    "year": 2024,
@@ -832,23 +855,23 @@
   },
   {
    "year": 2025,
-   "usd": 46397381
+   "usd": 51725787
   },
   {
    "year": 2026,
-   "usd": 24310027
+   "usd": 24313764
   }
  ],
  "flows": [
   {
+   "donor": "Gates Foundation",
+   "recipient": "Global / multi-country",
+   "usd": 77728595
+  },
+  {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
    "recipient": "Global / multi-country",
    "usd": 74574777
-  },
-  {
-   "donor": "Gates Foundation",
-   "recipient": "Global / multi-country",
-   "usd": 73105988
   },
   {
    "donor": "European Commission - Directorate-General for International Partnerships",
@@ -961,6 +984,11 @@
    "usd": 3927561
   },
   {
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "FI",
+   "usd": 3892526
+  },
+  {
    "donor": "Gates Foundation",
    "recipient": "South Africa",
    "usd": 3786791
@@ -1034,11 +1062,6 @@
    "donor": "Gates Foundation",
    "recipient": "Bangladesh",
    "usd": 1772660
-  },
-  {
-   "donor": "Open Society Foundations",
-   "recipient": "Global / multi-country",
-   "usd": 1730000
   }
  ],
  "activities": [
@@ -1423,6 +1446,25 @@
    ]
   },
   {
+   "id": "DAC-1601-INV-091193",
+   "title": "Safe Inference Algorithms for Drug Discovery",
+   "donor": "Gates Foundation",
+   "recipient": "Global / multi-country",
+   "sector": "Medical research",
+   "ai_category": "health_ai",
+   "usd": 4622607,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-091193",
+   "allocations": [
+    {
+     "name": "Global / multi-country",
+     "iso3": null,
+     "usd": 4622607
+    }
+   ]
+  },
+  {
    "id": "DAC-1601-INV-084276",
    "title": "Using AI to enhance mAb design for affordable access in LMICs",
    "donor": "Gates Foundation",
@@ -1571,6 +1613,25 @@
      "name": "Philippines",
      "iso3": "PHL",
      "usd": 3931821
+    }
+   ]
+  },
+  {
+   "id": "41AAA-23073-002",
+   "title": "UN Futures Lab Global Hub",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "FI",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 3892526,
+   "year": 2023,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-23073-002",
+   "allocations": [
+    {
+     "name": "FI",
+     "iso3": "FI",
+     "usd": 3892526
     }
    ]
   },
@@ -2772,6 +2833,30 @@
    ]
   },
   {
+   "id": "41AAA-24382-001",
+   "title": "Support to Advisory Body on Artificial Intelligence for the Office of the UN Secretary General\u2019s Special Envoy on Technology",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 1080843,
+   "year": 2023,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-001",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 854190
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 226653
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6234956",
    "title": "AI tools for PGS skills development and implementation",
    "donor": "Gates Foundation",
@@ -2860,29 +2945,9 @@
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-081890",
    "allocations": [
     {
-     "name": "Ethiopia",
-     "iso3": "ETH",
-     "usd": 110671
-    },
-    {
-     "name": "Kenya",
-     "iso3": "KEN",
-     "usd": 393496
-    },
-    {
-     "name": "Nigeria",
-     "iso3": "NGA",
-     "usd": 135264
-    },
-    {
-     "name": "Rwanda",
-     "iso3": "RWA",
-     "usd": 233639
-    },
-    {
-     "name": "Senegal",
-     "iso3": "SEN",
-     "usd": 61484
+     "name": "Zambia",
+     "iso3": "ZMB",
+     "usd": 36890
     },
     {
      "name": "South Africa",
@@ -2890,9 +2955,29 @@
      "usd": 73781
     },
     {
-     "name": "Zambia",
-     "iso3": "ZMB",
-     "usd": 36890
+     "name": "Senegal",
+     "iso3": "SEN",
+     "usd": 61484
+    },
+    {
+     "name": "Rwanda",
+     "iso3": "RWA",
+     "usd": 233639
+    },
+    {
+     "name": "Nigeria",
+     "iso3": "NGA",
+     "usd": 135264
+    },
+    {
+     "name": "Kenya",
+     "iso3": "KEN",
+     "usd": 393496
+    },
+    {
+     "name": "Ethiopia",
+     "iso3": "ETH",
+     "usd": 110671
     }
    ]
   },
@@ -3349,6 +3434,30 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 730704
+    }
+   ]
+  },
+  {
+   "id": "41AAA-24382-004",
+   "title": "Global Cooperation on AI Governance",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "2 countries",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 705799,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-004",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 537889
+    },
+    {
+     "name": "CH",
+     "iso3": "CH",
+     "usd": 167910
     }
    ]
   },
@@ -11186,6 +11295,25 @@
      "name": "Nigeria",
      "iso3": "NGA",
      "usd": 4492
+    }
+   ]
+  },
+  {
+   "id": "41AAA-24382-008",
+   "title": "Support to Office of the UN SG\u2019s Special Envoy on Technology: the Global Dialogue on Artificial Intelligence Governance",
+   "donor": "United Nations Office for Project Services (UNOPS)",
+   "recipient": "US",
+   "sector": "ICT",
+   "ai_category": "governance_policy",
+   "usd": 3737,
+   "year": 2026,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=41AAA-24382-008",
+   "allocations": [
+    {
+     "name": "US",
+     "iso3": "US",
+     "usd": 3737
     }
    ]
   },
