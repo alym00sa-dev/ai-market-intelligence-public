@@ -37512,6 +37512,1195 @@
           }
         }
       }
+    },
+    {
+      "week": "2026-12-23",
+      "baseline": false,
+      "by_company": {
+        "Anthropic": {
+          "total": 737,
+          "new": 62,
+          "removed": 41,
+          "social_impact": 62,
+          "new_social_impact": 4,
+          "dist": {
+            "category": {
+              "sales_gtm": 248,
+              "operations": 279,
+              "engineering": 152,
+              "research": 58
+            },
+            "sub_area": {
+              "sales": 91,
+              "finance": 62,
+              "hr": 20,
+              "platform_infra": 45,
+              "customer_success": 27,
+              "marketing": 24,
+              "research": 58,
+              "solutions": 87,
+              "security": 57,
+              "business_development": 25,
+              "policy": 26,
+              "program_management": 40,
+              "facilities": 16,
+              "hardware": 7,
+              "legal": 31,
+              "design": 6,
+              "trust_safety": 46,
+              "software_engineering": 61,
+              "product_management": 8
+            },
+            "vertical": {
+              "health_rd": 30,
+              "education": 8,
+              "health_delivery": 4
+            },
+            "theme": {
+              "training_infra_compute": 52,
+              "alignment_safety": 8,
+              "post_training_rl": 16,
+              "product_app_layer": 78,
+              "developer_platform": 15,
+              "reasoning": 4,
+              "biosecurity_cbrn": 4,
+              "evals_red_teaming": 7,
+              "foundation_pretraining": 9,
+              "data_pipeline": 5,
+              "agents_tool_use": 22,
+              "inference_serving": 12,
+              "security_misuse": 31,
+              "interpretability": 3,
+              "multimodal": 2
+            }
+          },
+          "new_dist": {
+            "category": {
+              "sales_gtm": 10,
+              "operations": 44,
+              "engineering": 7,
+              "research": 1
+            },
+            "sub_area": {
+              "solutions": 7,
+              "policy": 3,
+              "sales": 2,
+              "hardware": 1,
+              "legal": 9,
+              "design": 1,
+              "finance": 14,
+              "trust_safety": 8,
+              "facilities": 2,
+              "hr": 2,
+              "program_management": 4,
+              "security": 7,
+              "customer_success": 1,
+              "research": 1
+            },
+            "vertical": {
+              "health_delivery": 1,
+              "health_rd": 1
+            },
+            "theme": {
+              "product_app_layer": 3,
+              "biosecurity_cbrn": 1,
+              "training_infra_compute": 2,
+              "security_misuse": 7,
+              "alignment_safety": 1,
+              "agents_tool_use": 1
+            }
+          },
+          "removed_dist": {
+            "category": {
+              "operations": 16,
+              "engineering": 3,
+              "sales_gtm": 18,
+              "other": 4
+            },
+            "sub_area": {
+              "program_management": 2,
+              "software_engineering": 1,
+              "hr": 1,
+              "business_development": 4,
+              "solutions": 5,
+              "sales": 5,
+              "hardware": 1,
+              "facilities": 4,
+              "unknown": 4,
+              "finance": 5,
+              "customer_success": 3,
+              "marketing": 2,
+              "product_management": 1,
+              "design": 2,
+              "policy": 1
+            },
+            "vertical": {
+              "health_delivery": 1,
+              "health_rd": 1
+            },
+            "theme": {
+              "alignment_safety": 1,
+              "product_app_layer": 3,
+              "training_infra_compute": 4,
+              "developer_platform": 1,
+              "robotics_embodied": 1
+            }
+          }
+        },
+        "Google": {
+          "total": 1816,
+          "new": 393,
+          "removed": 557,
+          "social_impact": 41,
+          "new_social_impact": 13,
+          "dist": {
+            "category": {
+              "sales_gtm": 500,
+              "operations": 539,
+              "engineering": 682,
+              "research": 95
+            },
+            "sub_area": {
+              "solutions": 146,
+              "program_management": 218,
+              "policy": 18,
+              "sales": 253,
+              "legal": 16,
+              "hardware": 160,
+              "platform_infra": 88,
+              "software_engineering": 329,
+              "business_development": 52,
+              "research": 95,
+              "security": 49,
+              "trust_safety": 34,
+              "product_management": 113,
+              "design": 51,
+              "customer_success": 22,
+              "marketing": 32,
+              "finance": 22,
+              "hr": 19,
+              "facilities": 99
+            },
+            "vertical": {
+              "health_delivery": 9,
+              "education": 23,
+              "agriculture": 1,
+              "health_rd": 3
+            },
+            "theme": {
+              "agents_tool_use": 106,
+              "training_infra_compute": 302,
+              "inference_serving": 43,
+              "product_app_layer": 116,
+              "alignment_safety": 10,
+              "multimodal": 15,
+              "evals_red_teaming": 26,
+              "security_misuse": 67,
+              "reasoning": 2,
+              "developer_platform": 12,
+              "data_pipeline": 7,
+              "robotics_embodied": 8,
+              "post_training_rl": 9,
+              "foundation_pretraining": 6,
+              "biosecurity_cbrn": 3
+            }
+          },
+          "new_dist": {
+            "category": {
+              "sales_gtm": 129,
+              "engineering": 139,
+              "operations": 110,
+              "research": 15
+            },
+            "sub_area": {
+              "sales": 69,
+              "platform_infra": 12,
+              "legal": 3,
+              "business_development": 14,
+              "research": 15,
+              "solutions": 37,
+              "program_management": 45,
+              "software_engineering": 70,
+              "hardware": 30,
+              "product_management": 28,
+              "marketing": 9,
+              "design": 9,
+              "customer_success": 2,
+              "finance": 6,
+              "security": 12,
+              "hr": 3,
+              "facilities": 16,
+              "trust_safety": 8,
+              "policy": 5
+            },
+            "vertical": {
+              "education": 3,
+              "health_delivery": 2
+            },
+            "theme": {
+              "training_infra_compute": 55,
+              "evals_red_teaming": 3,
+              "agents_tool_use": 21,
+              "product_app_layer": 28,
+              "inference_serving": 7,
+              "reasoning": 1,
+              "multimodal": 3,
+              "security_misuse": 17,
+              "developer_platform": 3,
+              "data_pipeline": 1,
+              "post_training_rl": 2,
+              "alignment_safety": 1
+            }
+          },
+          "removed_dist": {
+            "category": {
+              "engineering": 207,
+              "sales_gtm": 169,
+              "research": 24,
+              "operations": 157
+            },
+            "sub_area": {
+              "software_engineering": 108,
+              "hardware": 40,
+              "solutions": 44,
+              "sales": 89,
+              "research": 24,
+              "business_development": 11,
+              "security": 13,
+              "program_management": 71,
+              "hr": 5,
+              "product_management": 29,
+              "platform_infra": 28,
+              "policy": 6,
+              "design": 16,
+              "trust_safety": 5,
+              "facilities": 30,
+              "finance": 3,
+              "customer_success": 8,
+              "marketing": 19,
+              "legal": 8
+            },
+            "vertical": {
+              "health_rd": 4,
+              "education": 3,
+              "health_delivery": 4,
+              "agriculture": 1
+            },
+            "theme": {
+              "product_app_layer": 38,
+              "training_infra_compute": 85,
+              "agents_tool_use": 23,
+              "security_misuse": 15,
+              "alignment_safety": 3,
+              "biosecurity_cbrn": 1,
+              "post_training_rl": 7,
+              "robotics_embodied": 4,
+              "data_pipeline": 12,
+              "inference_serving": 10,
+              "multimodal": 6,
+              "evals_red_teaming": 3,
+              "reasoning": 1,
+              "developer_platform": 2
+            }
+          }
+        },
+        "OpenAI": {
+          "total": 890,
+          "new": 57,
+          "removed": 82,
+          "social_impact": 36,
+          "new_social_impact": 3,
+          "dist": {
+            "category": {
+              "operations": 212,
+              "research": 66,
+              "engineering": 275,
+              "sales_gtm": 337
+            },
+            "sub_area": {
+              "program_management": 54,
+              "research": 64,
+              "trust_safety": 33,
+              "platform_infra": 60,
+              "software_engineering": 136,
+              "security": 28,
+              "hr": 38,
+              "marketing": 23,
+              "solutions": 151,
+              "customer_success": 48,
+              "facilities": 19,
+              "hardware": 43,
+              "business_development": 33,
+              "finance": 28,
+              "sales": 92,
+              "design": 5,
+              "product_management": 14,
+              "legal": 13,
+              "policy": 8
+            },
+            "vertical": {
+              "health_rd": 20,
+              "health_delivery": 5,
+              "education": 13
+            },
+            "theme": {
+              "training_infra_compute": 92,
+              "post_training_rl": 15,
+              "security_misuse": 51,
+              "data_pipeline": 10,
+              "product_app_layer": 169,
+              "inference_serving": 24,
+              "foundation_pretraining": 4,
+              "alignment_safety": 17,
+              "robotics_embodied": 18,
+              "evals_red_teaming": 14,
+              "agents_tool_use": 32,
+              "biosecurity_cbrn": 3,
+              "multimodal": 2,
+              "developer_platform": 7,
+              "reasoning": 4,
+              "interpretability": 1
+            }
+          },
+          "new_dist": {
+            "category": {
+              "operations": 18,
+              "sales_gtm": 29,
+              "engineering": 9,
+              "research": 1
+            },
+            "sub_area": {
+              "finance": 2,
+              "sales": 4,
+              "facilities": 3,
+              "hr": 5,
+              "platform_infra": 2,
+              "trust_safety": 2,
+              "business_development": 7,
+              "software_engineering": 4,
+              "solutions": 11,
+              "customer_success": 7,
+              "hardware": 3,
+              "program_management": 5,
+              "research": 1,
+              "policy": 1
+            },
+            "vertical": {},
+            "theme": {
+              "training_infra_compute": 4,
+              "security_misuse": 3,
+              "agents_tool_use": 3,
+              "product_app_layer": 6,
+              "inference_serving": 1,
+              "robotics_embodied": 1,
+              "post_training_rl": 1
+            }
+          },
+          "removed_dist": {
+            "category": {
+              "sales_gtm": 43,
+              "engineering": 9,
+              "operations": 30
+            },
+            "sub_area": {
+              "sales": 7,
+              "customer_success": 6,
+              "software_engineering": 5,
+              "finance": 8,
+              "hr": 6,
+              "trust_safety": 4,
+              "marketing": 15,
+              "business_development": 8,
+              "program_management": 6,
+              "facilities": 2,
+              "security": 1,
+              "legal": 5,
+              "platform_infra": 1,
+              "solutions": 5,
+              "product_management": 3
+            },
+            "vertical": {
+              "education": 1,
+              "health_delivery": 2
+            },
+            "theme": {
+              "security_misuse": 6,
+              "agents_tool_use": 1,
+              "product_app_layer": 6,
+              "training_infra_compute": 4,
+              "inference_serving": 1,
+              "alignment_safety": 1,
+              "robotics_embodied": 1
+            }
+          }
+        },
+        "Cohere": {
+          "total": 137,
+          "new": 11,
+          "removed": 4,
+          "social_impact": 25,
+          "new_social_impact": 0,
+          "dist": {
+            "category": {
+              "sales_gtm": 52,
+              "research": 18,
+              "engineering": 32,
+              "operations": 35
+            },
+            "sub_area": {
+              "solutions": 10,
+              "research": 18,
+              "platform_infra": 12,
+              "hr": 8,
+              "marketing": 7,
+              "software_engineering": 15,
+              "security": 4,
+              "sales": 26,
+              "product_management": 2,
+              "trust_safety": 2,
+              "program_management": 11,
+              "customer_success": 5,
+              "business_development": 5,
+              "facilities": 1,
+              "policy": 3,
+              "design": 1,
+              "finance": 4,
+              "legal": 3
+            },
+            "vertical": {
+              "education": 1
+            },
+            "theme": {
+              "agents_tool_use": 15,
+              "foundation_pretraining": 3,
+              "multimodal": 1,
+              "data_pipeline": 5,
+              "training_infra_compute": 6,
+              "product_app_layer": 2,
+              "post_training_rl": 7,
+              "inference_serving": 9,
+              "evals_red_teaming": 2,
+              "security_misuse": 5,
+              "alignment_safety": 1
+            }
+          },
+          "new_dist": {
+            "category": {
+              "sales_gtm": 5,
+              "operations": 3,
+              "engineering": 3
+            },
+            "sub_area": {
+              "solutions": 1,
+              "hr": 1,
+              "marketing": 4,
+              "platform_infra": 1,
+              "software_engineering": 2,
+              "finance": 1,
+              "sales": 1
+            },
+            "vertical": {},
+            "theme": {
+              "agents_tool_use": 3,
+              "inference_serving": 1
+            }
+          },
+          "removed_dist": {
+            "category": {
+              "sales_gtm": 2,
+              "operations": 2
+            },
+            "sub_area": {
+              "business_development": 1,
+              "hr": 1,
+              "finance": 1,
+              "marketing": 1
+            },
+            "vertical": {},
+            "theme": {}
+          }
+        },
+        "ByteDance": {
+          "total": 4969,
+          "new": 73,
+          "removed": 135,
+          "social_impact": 3,
+          "new_social_impact": 0,
+          "dist": {
+            "category": {
+              "engineering": 2238,
+              "operations": 1651,
+              "research": 697,
+              "sales_gtm": 358,
+              "other": 25
+            },
+            "sub_area": {
+              "software_engineering": 1316,
+              "program_management": 548,
+              "platform_infra": 379,
+              "product_management": 705,
+              "design": 155,
+              "hardware": 166,
+              "legal": 55,
+              "trust_safety": 203,
+              "finance": 64,
+              "research": 696,
+              "solutions": 115,
+              "facilities": 48,
+              "marketing": 94,
+              "customer_success": 68,
+              "business_development": 55,
+              "security": 88,
+              "hr": 85,
+              "sales": 69,
+              "policy": 34,
+              "data_pipeline": 1,
+              "unknown": 25
+            },
+            "vertical": {
+              "education": 30,
+              "health_rd": 5,
+              "health_delivery": 22
+            },
+            "theme": {
+              "agents_tool_use": 1020,
+              "evals_red_teaming": 197,
+              "post_training_rl": 221,
+              "inference_serving": 194,
+              "data_pipeline": 166,
+              "training_infra_compute": 439,
+              "robotics_embodied": 44,
+              "product_app_layer": 633,
+              "multimodal": 250,
+              "developer_platform": 24,
+              "alignment_safety": 27,
+              "foundation_pretraining": 38,
+              "reasoning": 20,
+              "security_misuse": 134
+            }
+          },
+          "new_dist": {
+            "category": {
+              "operations": 44,
+              "engineering": 18,
+              "research": 5,
+              "sales_gtm": 5,
+              "other": 1
+            },
+            "sub_area": {
+              "program_management": 16,
+              "finance": 2,
+              "product_management": 13,
+              "research": 5,
+              "software_engineering": 8,
+              "hardware": 3,
+              "solutions": 3,
+              "facilities": 3,
+              "sales": 1,
+              "platform_infra": 2,
+              "hr": 2,
+              "trust_safety": 5,
+              "design": 1,
+              "customer_success": 1,
+              "business_development": 7,
+              "unknown": 1
+            },
+            "vertical": {
+              "education": 2
+            },
+            "theme": {
+              "evals_red_teaming": 5,
+              "data_pipeline": 3,
+              "agents_tool_use": 13,
+              "product_app_layer": 4,
+              "post_training_rl": 1,
+              "developer_platform": 1,
+              "training_infra_compute": 8,
+              "inference_serving": 1
+            }
+          },
+          "removed_dist": {
+            "category": {
+              "engineering": 37,
+              "operations": 81,
+              "sales_gtm": 8,
+              "research": 9
+            },
+            "sub_area": {
+              "software_engineering": 19,
+              "product_management": 32,
+              "customer_success": 3,
+              "marketing": 7,
+              "policy": 2,
+              "program_management": 18,
+              "platform_infra": 5,
+              "design": 2,
+              "trust_safety": 20,
+              "business_development": 5,
+              "finance": 6,
+              "research": 9,
+              "security": 1,
+              "hr": 3,
+              "evals_red_teaming": 1,
+              "legal": 1,
+              "sales": 1
+            },
+            "vertical": {
+              "education": 5
+            },
+            "theme": {
+              "agents_tool_use": 21,
+              "post_training_rl": 5,
+              "product_app_layer": 14,
+              "multimodal": 7,
+              "data_pipeline": 3,
+              "developer_platform": 1,
+              "training_infra_compute": 5,
+              "evals_red_teaming": 19,
+              "inference_serving": 3,
+              "robotics_embodied": 1,
+              "security_misuse": 2,
+              "alignment_safety": 1
+            }
+          }
+        },
+        "Tencent": {
+          "total": 681,
+          "new": 54,
+          "removed": 61,
+          "social_impact": 3,
+          "new_social_impact": 0,
+          "dist": {
+            "category": {
+              "engineering": 273,
+              "sales_gtm": 135,
+              "operations": 201,
+              "research": 72
+            },
+            "sub_area": {
+              "platform_infra": 90,
+              "software_engineering": 134,
+              "marketing": 16,
+              "product_management": 123,
+              "policy": 1,
+              "customer_success": 16,
+              "business_development": 17,
+              "solutions": 56,
+              "research": 72,
+              "sales": 18,
+              "design": 67,
+              "program_management": 49,
+              "inference_serving": 1,
+              "security": 10,
+              "hardware": 4,
+              "finance": 4,
+              "legal": 1,
+              "facilities": 2
+            },
+            "vertical": {
+              "health_delivery": 4,
+              "education": 2
+            },
+            "theme": {
+              "training_infra_compute": 45,
+              "agents_tool_use": 131,
+              "product_app_layer": 98,
+              "data_pipeline": 14,
+              "multimodal": 44,
+              "inference_serving": 55,
+              "evals_red_teaming": 16,
+              "foundation_pretraining": 4,
+              "developer_platform": 8,
+              "security_misuse": 13,
+              "post_training_rl": 17,
+              "alignment_safety": 3,
+              "robotics_embodied": 1,
+              "reasoning": 4
+            }
+          },
+          "new_dist": {
+            "category": {
+              "sales_gtm": 21,
+              "operations": 19,
+              "engineering": 12,
+              "research": 2
+            },
+            "sub_area": {
+              "marketing": 5,
+              "customer_success": 4,
+              "business_development": 1,
+              "product_management": 12,
+              "platform_infra": 4,
+              "program_management": 4,
+              "solutions": 8,
+              "software_engineering": 6,
+              "sales": 2,
+              "design": 6,
+              "research": 2
+            },
+            "vertical": {},
+            "theme": {
+              "agents_tool_use": 3,
+              "training_infra_compute": 3,
+              "evals_red_teaming": 3,
+              "product_app_layer": 10,
+              "multimodal": 4,
+              "inference_serving": 3,
+              "alignment_safety": 1,
+              "reasoning": 1
+            }
+          },
+          "removed_dist": {
+            "category": {
+              "engineering": 23,
+              "sales_gtm": 7,
+              "operations": 23,
+              "research": 8
+            },
+            "sub_area": {
+              "software_engineering": 19,
+              "solutions": 2,
+              "design": 7,
+              "product_management": 13,
+              "research": 8,
+              "hr": 1,
+              "sales": 4,
+              "program_management": 4,
+              "customer_success": 1,
+              "platform_infra": 2
+            },
+            "vertical": {},
+            "theme": {
+              "inference_serving": 3,
+              "product_app_layer": 9,
+              "agents_tool_use": 11,
+              "foundation_pretraining": 3,
+              "multimodal": 4,
+              "post_training_rl": 4,
+              "training_infra_compute": 1
+            }
+          }
+        },
+        "Amazon AGI": {
+          "total": 5907,
+          "new": 554,
+          "removed": 609,
+          "social_impact": 91,
+          "new_social_impact": 10,
+          "dist": {
+            "category": {
+              "sales_gtm": 1327,
+              "engineering": 1927,
+              "operations": 2222,
+              "research": 406,
+              "other": 25
+            },
+            "sub_area": {
+              "solutions": 715,
+              "business_development": 174,
+              "software_engineering": 1175,
+              "program_management": 897,
+              "research": 406,
+              "security": 151,
+              "product_management": 296,
+              "marketing": 96,
+              "finance": 194,
+              "design": 114,
+              "trust_safety": 39,
+              "hr": 325,
+              "legal": 117,
+              "sales": 197,
+              "hardware": 219,
+              "platform_infra": 202,
+              "facilities": 395,
+              "customer_success": 142,
+              "policy": 26,
+              "unknown": 25,
+              "robotics_hardware": 1,
+              "sales_management": 1
+            },
+            "vertical": {
+              "health_delivery": 58,
+              "education": 126,
+              "health_rd": 31,
+              "agriculture": 5
+            },
+            "theme": {
+              "agents_tool_use": 461,
+              "inference_serving": 132,
+              "alignment_safety": 10,
+              "product_app_layer": 672,
+              "security_misuse": 208,
+              "robotics_embodied": 213,
+              "post_training_rl": 55,
+              "evals_red_teaming": 31,
+              "multimodal": 42,
+              "data_pipeline": 147,
+              "training_infra_compute": 416,
+              "foundation_pretraining": 12,
+              "reasoning": 7,
+              "developer_platform": 19
+            }
+          },
+          "new_dist": {
+            "category": {
+              "engineering": 205,
+              "sales_gtm": 80,
+              "research": 41,
+              "operations": 228
+            },
+            "sub_area": {
+              "security": 14,
+              "solutions": 29,
+              "research": 41,
+              "program_management": 79,
+              "marketing": 12,
+              "software_engineering": 139,
+              "facilities": 57,
+              "platform_infra": 24,
+              "hardware": 16,
+              "business_development": 10,
+              "sales": 20,
+              "customer_success": 11,
+              "finance": 18,
+              "design": 14,
+              "legal": 13,
+              "hr": 29,
+              "product_management": 20,
+              "trust_safety": 5,
+              "policy": 3
+            },
+            "vertical": {
+              "education": 7,
+              "health_delivery": 7,
+              "agriculture": 2,
+              "health_rd": 1
+            },
+            "theme": {
+              "security_misuse": 20,
+              "robotics_embodied": 35,
+              "product_app_layer": 53,
+              "evals_red_teaming": 5,
+              "data_pipeline": 20,
+              "agents_tool_use": 44,
+              "training_infra_compute": 41,
+              "multimodal": 4,
+              "post_training_rl": 4,
+              "inference_serving": 8,
+              "foundation_pretraining": 3
+            }
+          },
+          "removed_dist": {
+            "category": {
+              "sales_gtm": 147,
+              "engineering": 195,
+              "operations": 238,
+              "research": 29
+            },
+            "sub_area": {
+              "business_development": 24,
+              "software_engineering": 128,
+              "customer_success": 17,
+              "hr": 43,
+              "research": 29,
+              "solutions": 73,
+              "product_management": 28,
+              "finance": 18,
+              "security": 8,
+              "sales": 19,
+              "hardware": 22,
+              "program_management": 98,
+              "platform_infra": 19,
+              "design": 23,
+              "facilities": 30,
+              "legal": 11,
+              "marketing": 14,
+              "policy": 3,
+              "trust_safety": 2
+            },
+            "vertical": {
+              "education": 5,
+              "health_delivery": 4,
+              "health_rd": 2
+            },
+            "theme": {
+              "product_app_layer": 72,
+              "post_training_rl": 4,
+              "inference_serving": 9,
+              "security_misuse": 18,
+              "training_infra_compute": 34,
+              "robotics_embodied": 30,
+              "agents_tool_use": 49,
+              "reasoning": 2,
+              "data_pipeline": 13,
+              "multimodal": 6,
+              "evals_red_teaming": 2,
+              "developer_platform": 2
+            }
+          }
+        },
+        "Microsoft Research": {
+          "total": 20,
+          "new": 0,
+          "removed": 550,
+          "social_impact": 0,
+          "new_social_impact": 0,
+          "dist": {
+            "category": {
+              "engineering": 9,
+              "operations": 4,
+              "sales_gtm": 6,
+              "research": 1
+            },
+            "sub_area": {
+              "platform_infra": 6,
+              "program_management": 3,
+              "solutions": 4,
+              "research": 1,
+              "finance": 1,
+              "security": 1,
+              "sales": 2,
+              "software_engineering": 2
+            },
+            "vertical": {},
+            "theme": {
+              "inference_serving": 3,
+              "training_infra_compute": 6,
+              "developer_platform": 1,
+              "security_misuse": 2,
+              "agents_tool_use": 2
+            }
+          },
+          "new_dist": {
+            "category": {},
+            "sub_area": {},
+            "vertical": {},
+            "theme": {}
+          },
+          "removed_dist": {
+            "category": {
+              "sales_gtm": 118,
+              "engineering": 200,
+              "research": 54,
+              "operations": 153,
+              "other": 25
+            },
+            "sub_area": {
+              "solutions": 84,
+              "software_engineering": 103,
+              "research": 53,
+              "facilities": 75,
+              "hardware": 42,
+              "platform_infra": 25,
+              "unknown": 25,
+              "program_management": 52,
+              "hr": 8,
+              "trust_safety": 3,
+              "product_management": 20,
+              "design": 2,
+              "security": 24,
+              "sales": 20,
+              "business_development": 4,
+              "finance": 4,
+              "marketing": 5,
+              "policy": 1
+            },
+            "vertical": {
+              "health_rd": 4,
+              "education": 1
+            },
+            "theme": {
+              "post_training_rl": 7,
+              "alignment_safety": 5,
+              "product_app_layer": 31,
+              "training_infra_compute": 91,
+              "agents_tool_use": 53,
+              "evals_red_teaming": 9,
+              "inference_serving": 16,
+              "security_misuse": 24,
+              "data_pipeline": 3,
+              "foundation_pretraining": 2,
+              "robotics_embodied": 1,
+              "multimodal": 2
+            }
+          }
+        }
+      },
+      "totals": {
+        "total": 15157,
+        "new": 1204,
+        "removed": 2039,
+        "social_impact": 261,
+        "new_social_impact": 30,
+        "dist": {
+          "category": {
+            "sales_gtm": 2963,
+            "operations": 5143,
+            "engineering": 5588,
+            "research": 1413,
+            "other": 50
+          },
+          "sub_area": {
+            "sales": 748,
+            "finance": 379,
+            "hr": 495,
+            "platform_infra": 882,
+            "customer_success": 328,
+            "marketing": 292,
+            "research": 1410,
+            "solutions": 1284,
+            "security": 388,
+            "business_development": 361,
+            "policy": 116,
+            "program_management": 1820,
+            "facilities": 580,
+            "hardware": 599,
+            "legal": 236,
+            "design": 399,
+            "trust_safety": 357,
+            "software_engineering": 3168,
+            "product_management": 1261,
+            "data_pipeline": 1,
+            "unknown": 50,
+            "inference_serving": 1,
+            "robotics_hardware": 1,
+            "sales_management": 1
+          },
+          "vertical": {
+            "health_rd": 89,
+            "education": 203,
+            "health_delivery": 102,
+            "agriculture": 6
+          },
+          "theme": {
+            "training_infra_compute": 1358,
+            "alignment_safety": 76,
+            "post_training_rl": 340,
+            "product_app_layer": 1768,
+            "developer_platform": 86,
+            "reasoning": 41,
+            "biosecurity_cbrn": 10,
+            "evals_red_teaming": 293,
+            "foundation_pretraining": 76,
+            "data_pipeline": 354,
+            "agents_tool_use": 1789,
+            "inference_serving": 472,
+            "security_misuse": 511,
+            "interpretability": 4,
+            "multimodal": 356,
+            "robotics_embodied": 284
+          }
+        },
+        "new_dist": {
+          "category": {
+            "sales_gtm": 279,
+            "operations": 466,
+            "engineering": 393,
+            "research": 65,
+            "other": 1
+          },
+          "sub_area": {
+            "solutions": 96,
+            "policy": 12,
+            "sales": 99,
+            "hardware": 53,
+            "legal": 25,
+            "design": 31,
+            "finance": 43,
+            "trust_safety": 28,
+            "facilities": 81,
+            "hr": 42,
+            "program_management": 153,
+            "security": 33,
+            "customer_success": 26,
+            "research": 65,
+            "platform_infra": 45,
+            "business_development": 39,
+            "software_engineering": 229,
+            "product_management": 73,
+            "marketing": 30,
+            "unknown": 1
+          },
+          "vertical": {
+            "health_delivery": 10,
+            "health_rd": 2,
+            "education": 12,
+            "agriculture": 2
+          },
+          "theme": {
+            "product_app_layer": 104,
+            "biosecurity_cbrn": 1,
+            "training_infra_compute": 113,
+            "security_misuse": 47,
+            "alignment_safety": 3,
+            "agents_tool_use": 88,
+            "evals_red_teaming": 16,
+            "inference_serving": 21,
+            "reasoning": 2,
+            "multimodal": 11,
+            "developer_platform": 4,
+            "data_pipeline": 24,
+            "post_training_rl": 8,
+            "robotics_embodied": 36,
+            "foundation_pretraining": 3
+          }
+        },
+        "removed_dist": {
+          "category": {
+            "engineering": 674,
+            "sales_gtm": 512,
+            "operations": 700,
+            "research": 124,
+            "other": 29
+          },
+          "sub_area": {
+            "software_engineering": 383,
+            "hardware": 105,
+            "sales": 145,
+            "customer_success": 38,
+            "finance": 45,
+            "solutions": 213,
+            "design": 52,
+            "product_management": 126,
+            "research": 123,
+            "marketing": 63,
+            "policy": 13,
+            "program_management": 251,
+            "platform_infra": 80,
+            "trust_safety": 34,
+            "business_development": 57,
+            "hr": 68,
+            "security": 47,
+            "facilities": 141,
+            "unknown": 29,
+            "legal": 25,
+            "evals_red_teaming": 1
+          },
+          "vertical": {
+            "education": 15,
+            "health_rd": 11,
+            "health_delivery": 11,
+            "agriculture": 1
+          },
+          "theme": {
+            "product_app_layer": 173,
+            "training_infra_compute": 224,
+            "security_misuse": 65,
+            "agents_tool_use": 158,
+            "inference_serving": 42,
+            "foundation_pretraining": 5,
+            "post_training_rl": 27,
+            "multimodal": 25,
+            "data_pipeline": 31,
+            "developer_platform": 6,
+            "evals_red_teaming": 33,
+            "robotics_embodied": 38,
+            "alignment_safety": 11,
+            "reasoning": 3,
+            "biosecurity_cbrn": 1
+          }
+        }
+      }
     }
   ]
 }
