@@ -77,7 +77,338 @@
       }
     }
   },
-  "company_summaries": {},
+  "company_summaries": {
+    "Anthropic": {
+      "building": [
+        "Reinforcement learning is the single most concentrated research bet \u2014 15+ roles spanning code RL, cybersecurity RL, distributed RL systems, RL velocity tooling, and general capability RL \u2014 with RL applied not just to alignment but to building core autonomy, coding, and security reasoning capabilities directly into Claude.",
+        "Anthropic is vertically integrating custom silicon: frontend chip design, physical design, packaging, verification, signal integrity, thermal, and manufacturing engineers \u2014 roughly a dozen hardware roles \u2014 constitute a full in-house chip program, not just datacenter procurement.",
+        "Physical infrastructure buildout runs unusually deep, with 10+ roles across datacenter electrical, mechanical, cooling, energy procurement, and OT security \u2014 including a dedicated energy lead for a \"multi-hundred megawatt\" footprint \u2014 indicating owned-and-operated compute at power-plant scale.",
+        "Security and misuse prevention is staffed as a broad, layered discipline \u2014 20+ roles covering model integrity and attestation, offensive hardware security, privacy infrastructure, safeguards ML, cybersecurity products, OT security, and engineering trust for AI agents writing code \u2014 not a single trust-and-safety team but parallel security surfaces treated independently.",
+        "Scientific discovery is an explicit product line, not a research sideline: a \"Claude Science\" product manager, Discovery research engineers building \"AI scientist systems,\" life sciences researchers, a biology research associate, and a CMC/manufacturing lead for drug development \u2014 roughly 8 roles \u2014 form a vertical from model capability through wet-lab application.",
+        "Multi-agent and agent infrastructure is being built as internal platform, not just external product: dedicated roles for multi-agent swarm coordination, agent runtime provisioning, engineering trust for agents operating Anthropic's own code and infrastructure, and agent connectivity via MCP \u2014 at least 5 roles treating agents as first-class internal operators.",
+        "The product and application layer is the largest single hiring surface at 40+ roles \u2014 growth engineering, enterprise compliance, billing, commerce, finetuning product, public sector, GTM agents, and labs \u2014 yet nearly every product role is building around Claude specifically, with no indication of platform-agnostic or multi-model tooling."
+      ],
+      "selling": [
+        "Cybersecurity is staffed as a standalone technical specialty across 10+ Applied AI Architect roles spanning the US, Japan, South Korea, India, Singapore, ASEAN, and Australia \u2014 a dedicated vertical practice built in-house rather than left to partners or generalist sellers.",
+        "Beneficial Deployments is resourced as a full GTM motion with its own Account Executives, dedicated Applied AI Architects, and sub-specializations in global education, public health, economic mobility, and nonprofits across 10+ roles \u2014 social-impact selling treated as a named segment, not a side initiative.",
+        "Applied AI Architects outnumber Account Executives roughly two-to-one across 30+ roles, each paired to a specific segment or geography and focused on integration into customer technology stacks \u2014 the sales motion is architecturally led, with technical deployment capacity far exceeding quota-carrying headcount.",
+        "APAC is built out country-by-country with dedicated roles calling out India, Singapore, ASEAN, Australia/New Zealand, Japan, and South Korea individually across 15+ postings \u2014 not a single regional overlay but discrete in-market coverage for each national market.",
+        "Channel and indirect revenue run through a distinct Partnerships track of 5+ Applied AI Architects building technical relationships with Global and Regional Systems Integrators and named cloud partners (AWS, GCP, Azure) \u2014 partner-sourced pipeline is engineered as its own technical sales function, separate from direct enterprise coverage.",
+        "A single Democratic Partnerships Applied AI Architect supports governments and civil-sector partners deploying Claude for democratic resilience \u2014 a unique role with no commercial parallel elsewhere in the dataset, signaling a distinct non-revenue GTM workstream built into the sales organization."
+      ],
+      "vertical_bullets": {
+        "health_rd": [
+          "A full wet-lab drug discovery operation\u2014not just software\u2014is being built in-house, spanning antibody design, infectious disease, computational chemistry, genetic medicine, bioinformatics, and lab facilities management across 15+ research and research-operations roles.",
+          "Enterprise sales and customer-facing teams (8+ roles including account executives, solutions architects, forward-deployed engineers, and customer success managers) cover pharma and biotech across the US, DACH, and Korea, showing Claude is already being commercialized as a life sciences product, not just a general-purpose model.",
+          "Dedicated biosafety and access-governance roles\u2014a biological safety researcher building safety classifiers and a TPM managing a \"Life Sciences Verification Program\" for refined safeguards access\u2014show that controlled, tiered access to biological knowledge in Claude is being operationalized as a distinct internal function."
+        ],
+        "health_delivery": [
+          "All four roles span the full stack of health-sector go-to-market \u2014 from safety policy design to technical deployment architecture to enterprise sales into hospitals and payors \u2014 built entirely in-house rather than through channel partners.",
+          "Two distinct Applied AI Architect roles split healthcare work between large commercial enterprises (health systems, life sciences) and global/public health nonprofits, an unusual breadth treating mission-driven deployments as a co-equal track alongside revenue-generating accounts."
+        ],
+        "agriculture": [],
+        "education": [
+          "Two roles \u2014 an Applied AI Architect and a Manager over that team \u2014 form a dedicated \"Beneficial Deployments\" unit pairing Claude with educational nonprofits and economic mobility organizations globally, an unusual combination of social-impact mission and technical deployment capacity built in-house.",
+          "A separate engineering role is building \"Claude Academy,\" a named product for end-user AI fluency, while three distinct training/education leadership roles (Head of Technical Training, Head of Training and Curriculum, Developer Education Lead) each target different audiences: external engineers, channel partners, and internal go-to-market teams \u2014 a breadth of education infrastructure spanning product, partner, and platform layers simultaneously."
+        ]
+      },
+      "social_impact_bullets": [
+        "Thirty-plus roles sell, architect, or manage Claude deployments whose explicit customer is a government agency, nonprofit, or public-health/education institution \u2014 Anthropic is building a full in-house go-to-market organization (sales, pre-sales engineering, customer success, channel partnerships) dedicated to public-benefit buyers rather than routing them through its commercial team.",
+        "The beneficial-deployments arm is unusually domain-specific: separate architect and engineering roles target global education, public health, economic mobility, and molecular-design life sciences, each staffed with dedicated technical headcount. This is not a generic \"tech for good\" desk but a parallel product-deployment operation organized by social sector.",
+        "A smaller but distinct cluster \u2014 roughly eight roles \u2014 sits outside deployment entirely: policy leads for biosecurity and international AI governance, a fellowship program funding independent economics and policy research, corporate philanthropy and grants management, and community-relations work around data-center siting. Anthropic is staffing its own policy-research and grantmaking infrastructure rather than delegating those functions to external foundations or consultancies."
+      ],
+      "shift": [
+        "Leaning into security/misuse (+7): Strongest signal this week\u2014multiple cyber partnership and applied security architect roles opened with zero closures, indicating deliberate investment in security capabilities.",
+        "Slight pullback from training infra/compute (\u22122) and robotics/embodied (\u22121): Minor net closures; too small to call a definitive trend\u2014likely noise rather than strategic retreat."
+      ]
+    },
+    "Google": {
+      "building": [
+        "Training infrastructure and custom silicon feature prominently across hiring \u2014 multiple roles span TPU architecture, physical design, power grid engineering, SoC verification, and accelerator systems software \u2014 signaling an end-to-end in-house hardware stack.",
+        "Agentic AI is not a research concept but a production deployment program \u2014 58+ roles include Forward Deployed Engineers embedding bespoke agentic solutions inside customer environments, business AI agent engineering managers, BigQuery agentic AI, Workspace agent skills teams, and storage architects explicitly designing for \"agentic workloads.\"",
+        "Security hiring treats AI itself as the attack surface \u2014 roles span AI product security, agentic AI SRE, on-premises AI infrastructure security, AI security standards across the full model lifecycle, and AI solution risk management simultaneously.",
+        "Evaluation and red-teaming carry a dedicated staffing line separate from alignment \u2014 21+ roles include a DeepMind research engineer designing frameworks to assess frontier models for harmful manipulation, a senior staff researcher building evaluation systems for Search, and data scientists defining metrics for AI-powered experiences, treating measurement as its own engineering discipline.",
+        "Multimodal agentic AI for wearables is staffed at senior-staff and staff levels for glasses specifically \u2014 at least two dedicated roles build on-device multimodal agentic systems for Google Glass, paired with a staff XR on-device agentic AI role, concentrating embodied agent work on head-worn form factors rather than phones or robots.",
+        "Alignment and safety research remains a small, specialized bench \u2014 just 9 roles, including a DeepMind frontier safety and alignment scientist and a researcher on the Humanity, Ethics and Alignment team designing alignment training methods, dwarfed roughly 25-to-1 by training infrastructure hiring.",
+        "A single DeepMind role for frontier AI forecasting and strategic foresight sits outside both safety and capability tracks \u2014 explicitly focused on predicting future AI capabilities rather than building or governing them, a research function with no peer roles in the dataset."
+      ],
+      "selling": [
+        "Google Cloud's AI sales force is organized into named industry verticals \u2014 financial services, healthcare/life sciences, automotive, retail, telco, power/energy \u2014 each with its own specialist manager and individual contributors across 20+ roles, treating every sector as a dedicated sales line rather than a horizontal product push.",
+        "Forward Deployed Engineers (8+ roles across English, Spanish, Portuguese, and Japanese) are embedded builders who ship production-grade agentic AI inside customer environments, solving integration and data-readiness blockers \u2014 a post-sale engineering motion that functions as a deployment guarantee, not advisory consulting.",
+        "Startups and AI-native companies each have their own dedicated sales specialist managers and individual contributors (4+ roles), segmenting born-digital buyers away from traditional enterprise accounts and staffing them with separate quota-carrying teams.",
+        "Latin America and Japan surface repeatedly through language-specific hiring \u2014 Portuguese-speaking AI sales managers, Spanish-speaking Forward Deployed Engineers, Japanese-speaking customer engineers and senior FDEs \u2014 totaling 8+ geo-linguistically targeted roles, building in-country selling and delivery capacity rather than covering these markets from US hubs.",
+        "A distinct partner-channel layer runs through Global Partner Practices, with Data+AI Regional Execution Leads and a Practice Lead defining how systems integrators deliver full-stack Data and AI outcomes (4 roles) \u2014 Google is scaling AI revenue through SI partners as a parallel motion to its direct sales force.",
+        "AI infrastructure gets its own technical sales apparatus: a Field Solutions Architect designing TPU/GPU deployments and a Global Sales Technologist doing pre-sales engineering (2 roles), selling Google's custom silicon and compute hardware as a standalone product line to both enterprises and startups."
+      ],
+      "vertical_bullets": {
+        "health_rd": [
+          "All three roles span distinct AI-for-health surfaces \u2014 pathogen detection, Gemini health data infrastructure, and sensor-based biomarker discovery \u2014 showing health R&D investment distributed across biosecurity, clinical data, and wearable-scale sensing rather than concentrated in any single modality.",
+          "Two of three roles (Research Engineer, DeepMind; Senior Research Engineer, Health Frontiers) are engineering-heavy applied research positions building production-grade AI models, not purely academic research, indicating these health efforts are oriented toward deployable systems, not papers."
+        ],
+        "health_delivery": [
+          "Five roles span a consumer health product called Health Guardian \u2014 covering product management, technical program management, SaMD algorithms, backend data infrastructure, and product support \u2014 an unusually full in-house stack from on-device ML through care-path integration to post-launch support.",
+          "Three sales and solutions roles target healthcare customers for Google Cloud (AI sales management, solutions architecture, public-sector field sales), each oriented around distinct buyer segments \u2014 commercial life sciences, provider transformation, and government health agencies \u2014 showing breadth across the entire payer landscape rather than concentration in one.",
+          "Search Health and Health Guardian both employ technical program managers whose descriptions reference AI-driven care-path platforms and cross-discipline coordination, indicating that consumer health delivery tooling is being built not as a single product but across at least two parallel surfaces \u2014 Search and a dedicated Guardian app."
+        ],
+        "agriculture": [
+          "A single role in DeepMind's Sustainability team focuses on AI for environmental problems like grid operations and renewable energy \u2014 not agriculture. No hiring signal for agriculture-specific work exists in this data."
+        ],
+        "education": [
+          "A dedicated Education AI product stack is being assembled end-to-end: a PM for an AI platform integrated with Google Classroom, a backend engineering manager, and a learning design specialist \u2014 building AI-native education tools in-house, not just wrapping existing products (3 roles).",
+          "The go-to-market apparatus around Google for Education is unusually broad for a single vertical: field sales reps (2), a government affairs representative, a business program manager pairing Workspace with Gemini AI, a strategy manager, a product strategy/ops specialist, a social marketing manager, and a senior cross-product education marketing strategist \u2014 8 roles spanning sales, policy, operations, and marketing, all explicitly linking AI capabilities to education customers.",
+          "Nine student/university-graduate researcher and engineer postings are tagged to the Education vertical but do none of its work \u2014 they cover TPU silicon design, general scientific research, and CAD infrastructure, indicating these roles are classified under Education for hiring-pipeline or university-relations reasons rather than reflecting education-product investment."
+        ]
+      },
+      "social_impact_bullets": [
+        "Thirty of the 41 roles sell, deploy, or technically support Google Cloud to government agencies \u2014 federal, state, local, and education \u2014 spanning field sales reps, customer engineers, and directors across dozens of U.S. jurisdictions and multiple countries. Google is building a dedicated, full-stack commercial apparatus aimed at public-sector IT budgets.",
+        "A distinct cluster of seven roles shapes the rules AI operates under rather than the products themselves: AI policy managers at DeepMind for Europe and APAC, government affairs managers for trade and youth safety, paid-media advocacy on AI regulation, and research-and-insights policy work. Google is staffing both the technical-regulatory interface and the public-persuasion layer for AI governance simultaneously \u2014 an unusual breadth for a single hiring wave.",
+        "A small set of roles \u2014 just three or four \u2014 targets societal benefit that is neither sales nor policy: a DeepMind sustainability engineer applying AI to grid operations and renewable energy, a research engineer building pathogen-detection models, an education AI product manager integrating with Google Classroom, and a gReach associate engineer program explicitly hiring people with disabilities. These are the only positions whose primary beneficiary is a community or cause rather than a paying customer or a regulatory outcome."
+      ],
+      "shift": [
+        "Google is pulling back most sharply from training infra/compute (\u221230) and data pipeline (\u221211), while also trimming product/app layer (\u221210) \u2014 the largest net closures this week.",
+        "The massive +393 net openings are dominated by unthemed Cloud AI sales and go-to-market roles, signaling a commercial revenue push rather than a shift toward any specific technical capability."
+      ]
+    },
+    "OpenAI": {
+      "building": [
+        "Training infrastructure and compute is the dominant hiring category by a wide margin \u2014 77 roles spanning custom silicon firmware, collective communication networking in CUDA/C++, thermal and mechanical hardware design, datacenter networking technicians for Stargate campuses, and distributed training runtime optimization \u2014 an end-to-end vertical build from chip to supercomputer, not cloud rental.",
+        "Product and application-layer engineering is the second-largest concentration at 61 roles, but its breadth is the signal: it now spans ads monetization infrastructure, youth well-being features, educational learning experiences, consumer device firmware and embedded Linux kernels, and enterprise Codex agents \u2014 ChatGPT is being built out as a diversified consumer platform, not a single chatbot.",
+        "Security and misuse prevention account for 34 roles, but what stands out is the specialization: dedicated agent security engineers designing controls against risks from agentic AI systems, an intelligence and investigations team building misuse-detection tooling, integrity foundations countering financial abuse, and a safety data flywheel capturing safety-critical moments from deployed models \u2014 security is organized around distinct threat surfaces, not a single function.",
+        "Agents and tool use span multiple roles whose descriptions explicitly name persistent multi-agent coordination, long-horizon execution, sandboxed code environments for RL training, and agentic search \u2014 treating agents as a research-and-infrastructure problem simultaneously.",
+        "Robotics is staffed as a full hardware-software vertical with roles covering control systems, electrical engineering, firmware for embedded real-time systems, and data-collection software \u2014 described as pursuing \"general-purpose robotics\" and \"AGI-level intelligence in dynamic, real-world settings.\"",
+        "Post-training, reinforcement learning, and reasoning span multiple roles referencing o1/o3-class systems, next-generation RL methods for aligned agents, safety training via reinforcement learning, and human-data infrastructure for preference alignment.",
+        "Custom AI-native silicon is an active hardware program, not a future plan: roles for ASIC firmware modeling, signal integrity, thermal engineering, optics sourcing, and product manufacturing engineering all reference \"Jalape\u00f1o and successors\" by name, with descriptions spanning concept-through-production lifecycle \u2014 OpenAI is building its own chips through to volume manufacturing."
+      ],
+      "selling": [
+        "Forward Deployed Engineering is OpenAI's heaviest single investment across these roles, with 15+ FDE individual contributors and managers spanning NYC, London, Munich, Dublin, Paris, and Tokyo \u2014 a globally distributed, in-house professional-services arm embedded directly with customers, not outsourced to partners.",
+        "Healthcare, life sciences, and financial services each have dedicated vertical roles \u2014 account directors, product marketers, deployment leads, and specialized AI architects \u2014 across 8+ postings. These industries are staffed with their own end-to-end GTM stacks, not served by generalist sellers pulling in specialists.",
+        "\"Digital native\" companies are carved out as a distinct segment from traditional large enterprise, with their own account directors, applied AI architects, and engineering support across 6+ roles. OpenAI treats API-heavy tech companies as a separate buying motion from legacy enterprises undergoing AI transformation.",
+        "Government and national security carry a self-contained GTM unit: federal account directors, a forward deployed software engineer cleared for government work, an enablement lead focused on agency adoption, and a dedicated applied AI engineer for cyber \u2014 at least 5 roles building a walled-off public-sector practice with its own technical and change-management staff.",
+        "Applied AI Architects appear in 15+ postings across geographies and verticals, functioning as senior technical owners of entire customer portfolios who design production architectures and drive sustained adoption \u2014 a pre-and-post-sales hybrid role that collapses what most vendors split between solutions engineering and customer success.",
+        "Japan is the only APAC market with a full local GTM stack: an enterprise sales manager, a forward deployed engineer, an applied AI architect, an applied AI engineer, and a partner director \u2014 5+ roles constituting a standalone country operation, not a regional outpost."
+      ],
+      "vertical_bullets": {
+        "health_rd": [
+          "A dozen applied-scientist roles span an unusually complete drug-discovery pipeline in-house \u2014 genomics, computational biology, protein design, small-molecule design, medicinal chemistry, microbiology, molecular biology, and computational chemistry \u2014 staffing an internal R&D lab, not just a customer-facing toolset.",
+          "Six forward-deployed engineers and deployment leads, spread across SF, NYC, and London, are embedding directly inside pharma, biotech, and CRO customers to ship production AI systems for drug discovery and clinical development in regulated environments \u2014 a dedicated field-engineering force paired one-to-one with the internal science build.",
+          "A single Health team role within Post Training focuses not on drug discovery but on making models medically intelligent for patients and clinicians, sitting organizationally apart from the Life Sciences group \u2014 a separate surface area targeting direct consumer and clinical health alongside the enterprise R&D effort."
+        ],
+        "health_delivery": [
+          "All five roles span the full health delivery stack\u2014from consumer-facing health features in ChatGPT to enterprise sales into health systems and payers to clinical workflow engineering\u2014showing an end-to-end build across patient, clinician, and organizational layers rather than a single entry point.",
+          "A dedicated Applied AI Architect role focuses specifically on cybersecurity and compliance for healthcare deployments, pairing secure AI solution design with advising providers and payers on compliant adoption."
+        ],
+        "agriculture": [],
+        "education": [
+          "Six roles build a full-stack enterprise customer education operation \u2014 from technical curriculum development and builder training through advanced user programs to adoption metrics and GTM packaging \u2014 an unusually self-contained corporate training business embedded inside a product company.",
+          "Three roles (Account Director, Global Head of Education GTM, Enablement Lead - EDU) form a dedicated sales and enablement motion targeting K-12 districts, universities, and national education systems as institutional buyers, distinct from the enterprise workforce training track and staffed with its own go-to-market leadership.",
+          "Two product-building roles (Principal Software Engineer and Product Data Scientist for youth, families, and learning) show ChatGPT's learning features being engineered as a first-class product surface with dedicated data science for under-18 audiences \u2014 an in-house investment in consumer education, not just an enterprise play."
+        ]
+      },
+      "social_impact_bullets": [
+        "Twenty-three of the 36 roles serve government buyers \u2014 spanning U.S. defense, intelligence, civilian agencies, and international public sectors from Latin America to Korea to Central/Eastern Europe \u2014 with dedicated sales, engineering, enablement, and architecture built in-house rather than through integrators, an unusually vertically integrated government practice for an AI lab.",
+        "A distinct in-house research investment targets individual well-being directly: the Human Flourishing team studies AI's grasp of human values across education and mental health, while the Health team works on making medical intelligence accessible to patients and clinicians \u2014 just two research roles, but they sit inside Post Training, embedding societal-benefit goals into model development itself.",
+        "Education and community uplift run across multiple layers \u2014 a Global Head of Education GTM, an Education AI Architect for universities and schools, an Education Enablement Lead, a Higher Education Account Director, and a Workforce Development Manager building local talent pipelines around data-center sites \u2014 six roles that treat education not as a single vertical but as a combined go-to-market, technical deployment, and community investment function."
+      ],
+      "shift": [
+        "OpenAI is leaning heavily into commercial scaling \u2014 Korea market expansion, enterprise/mid-market sales, ads, and partnerships dominate new openings \u2014 while technical capability-theme shifts are minimal and noisy.",
+        "Agents/tool-use shows a modest uptick (ChatSRE autonomous agent roles), but alignment & safety and security/misuse both ticked down slightly; the signal is too small to call a definitive trend."
+      ]
+    },
+    "Cohere": {
+      "building": [
+        "Agentic systems are the single largest hiring concentration \u2014 13 roles spanning forward-deployed engineers across four geographies (Europe, Korea, UK public sector, Canada), agent infrastructure, agent code modeling, agentic environments, analytics, and dedicated product and engineering management \u2014 an end-to-end buildout from research through field deployment.",
+        "Security and safety hiring is unusually broad and layered for an enterprise AI company \u2014 5 security roles plus a dedicated agent safety researcher cover product security, security operations, adversarial robustness research, cybersecurity AI applications, and agent-specific safeguards, treating security as a cross-cutting discipline rather than a single team.",
+        "Post-training and reinforcement learning are staffed as distinct, parallel efforts \u2014 5 post-training/RL roles include separate hires for RL environments, RL generalization research, RL integration engineering, and post-training data infrastructure, showing RL treated not as a fine-tuning step but as its own research surface with dedicated tooling.",
+        "Inference and serving infrastructure draws 8 roles across backend optimization, forward-deployed inference engineers, cloud platform, reliability/observability, and performance/scalability \u2014 a full production stack built in-house rather than relying on third-party serving frameworks.",
+        "Sovereign AI appears as both a research role and a forward-deployed engineering role, paired with public-sector infrastructure specialists in Canada and the UK \u2014 an uncommon pairing that ties localized model deployment directly to regulated government customers, not just enterprise.",
+        "Data pipeline and annotation hiring spans 5 roles that combine general-purpose data infrastructure engineers with narrow domain-specific annotation specialists (German language, civil/mechanical/electrical/chemical engineering), indicating training data curation is handled internally across both breadth and specialized verticals."
+      ],
+      "selling": [
+        "Public sector and defense is staffed as a standalone vertical with 15+ dedicated roles \u2014 AEs for US federal civilian, Canadian defence/intelligence, German PUBSEC, Nordic public sector, SLED, higher education, and a VP of Sales leading it \u2014 a scale that treats government as a primary revenue line, not a side effort.",
+        "Germany alone carries a Senior AE for public sector, a Customer Success Manager, a Partner Development Manager, and a PR & Communications Manager \u2014 four distinct functions built in-country, an unusually deep local operation for a single European market rather than covering it remotely from a regional hub.",
+        "Agentic platform deployment is a named focus across Forward Deployed Engineers in Japan and the Middle East and a dedicated Adoption Specialist for \"Infrastructure & Agentic\" \u2014 Cohere is building hands-on implementation capacity around agentic systems specifically, not just model API access.",
+        "Nine Solutions Architect roles span the UK, Nordics, Benelux, Spain, UAE, US public sector, and a global generalist \u2014 technical pre-sales is replicated per-geography rather than centralized, embedding deep proof-of-concept work into every regional sales cycle.",
+        "Industry-vertical AEs are hired individually for energy/oil-and-gas/utilities, manufacturing, financial services (UK&I), banking (via a dedicated CSM), and technology \u2014 each sector gets its own named seller, distributing bets across regulated and industrial segments rather than concentrating on one.",
+        "A single Performance Marketing Manager for PLG sits alongside 50+ enterprise-sales and field roles, showing product-led growth is a nascent, lightly resourced channel operating in the shadow of a dominant high-touch, rep-driven go-to-market motion."
+      ],
+      "vertical_bullets": {
+        "health_rd": [],
+        "health_delivery": [],
+        "agriculture": [],
+        "education": [
+          "A single Senior Account Executive role targets higher education public-sector institutions specifically, suggesting Cohere may be carving out a dedicated sales motion for this vertical."
+        ]
+      },
+      "social_impact_bullets": [
+        "All 25 roles serve government or public-institution buyers \u2014 defense ministries, federal civilian agencies, state/provincial/local governments, and public universities \u2014 selling and deploying Cohere's commercial AI products to them as paying customers, not donating technology or serving underserved communities.",
+        "The concentration is overwhelmingly in sales and delivery execution: 13 account-executive roles, 5 technical program managers, 3 forward-deployed or solutions engineers, 2 customer success managers \u2014 a full commercial go-to-market apparatus built in-house across nine countries, not a grants-funded or philanthropic operation.",
+        "Two government-affairs roles (Japan, Germany) and one public-sector contracting counsel sit alongside this sales infrastructure, handling regulatory access and procurement mechanics \u2014 functions that serve Cohere's market entry, not public-interest advocacy or policy reform on behalf of communities."
+      ],
+      "shift": [
+        "Leaning into agents/tool-use (+3): Cohere is doubling down on agentic platform buildout, adding both engineering management and forward-deployed roles, including Japan market expansion.",
+        "Most remaining hires are GTM, finance, and recruiting\u2014no other technical theme shows meaningful movement; the signal is concentrated, not broad."
+      ]
+    },
+    "ByteDance": {
+      "building": [
+        "Agents and tool-use feature prominently across numerous roles \u2014 these are not abstract research positions but build production agent orchestration, task planning, context management, memory systems, and tool-calling frameworks wired into Douyin's billion-user creative workflows and merchant operations.",
+        "ByteDance is designing and fabricating its own AI chips end-to-end, with 30+ roles spanning ASIC architecture, RTL design, IP verification, firmware, compiler backends, interconnect drivers, BSP software, and profiling tools \u2014 a full custom silicon stack from transistor-level design through multi-chip cluster software, not merely adapting third-party accelerators.",
+        "AI Coding and developer-productivity tooling recur across at least four distinct organizations (AI Data, Douyin AI, chip R&D, and model data services), each building code generation, test assistance, code review, and \"Harness Engineering\" into real development workflows \u2014 an unusually broad internal deployment of AI-augmented software engineering rather than a single centralized team.",
+        "The AI Data and Safety team has 10+ product manager roles solely defining evaluation frameworks, data annotation strategies, and capability benchmarks for specific model verticals \u2014 reasoning, science, code/agents, image generation, world models \u2014 treating data-strategy-per-capability-domain as a distinct, specialized product discipline separate from engineering.",
+        "Two dedicated roles build AI Agent systems specifically for automated kernel code generation on ByteDance's custom chips, combining multi-round self-correction loops with performance optimization harnesses \u2014 an unusual intersection where agent technology is pointed inward at the company's own chip software stack rather than at external users.",
+        "Physical AI and AI for Science surface in a small but concrete cluster of roles: a product strategist for industrial design, CAD/CAE, and semiconductor manufacturing data; foundation model researchers for materials discovery and quantum chemistry; and an agent platform engineer for automated scientific research workflows \u2014 extending model development into domains with no direct connection to ByteDance's consumer products."
+      ],
+      "selling": [
+        "Across 10+ roles, ByteDance sells Volcano Engine's large models, AI Agent platforms, and cloud infrastructure directly to enterprise customers through regionally segmented field sales teams (\u534e\u5317, \u534e\u5357, \u534e\u4e1c/\u6caa\u82cf\u7696) paired with dedicated pre-sales solution architects \u2014 a classic enterprise software motion, not product-led growth.",
+        "Forward-deployed engineers, AI consulting architects, and AI transformation specialists span 6+ roles building production Agent systems, running POCs, and guiding enterprise customers through implementation \u2014 the sales motion embeds technical delivery directly into the deal cycle, mirroring Palantir-style deployment rather than self-serve cloud consumption.",
+        "SMB and mid-market customers get a distinct motion: 3+ roles focused on building Demos, crafting industry-specific AI solution packages, and conducting hands-on AI adoption coaching for business owners \u2014 a parallel, lighter-touch channel operating separately from the large-enterprise field force.",
+        "BytePlus international sales and market strategy roles (5+ postings) target emerging global markets with AI and cloud services sold through English-language enterprise sales, competitive intelligence, and regional growth marketing \u2014 a dedicated international GTM organization distinct from the domestic Volcano Engine team.",
+        "Feishu/Lark commercial roles (4+ postings) sell AI-augmented workplace tools to enterprise decision-makers through a combination of AI practice trainers, pre-sales consultants for project management workflows, and content marketers showcasing AI use cases \u2014 the motion leads with AI transformation narrative rather than traditional SaaS feature demos.",
+        "Internal-facing AI product roles across Douyin, TikTok, TikTok Shop, and Douyin Local Services (15+ postings) build AI Agents, LLM-powered analytics, and AI sales assistants consumed by ByteDance's own sales teams, merchants, and service providers \u2014 the company is simultaneously its own largest customer for the AI platform it sells externally."
+      ],
+      "vertical_bullets": {
+        "health_rd": [
+          "Three of the five roles staff a full wet-lab-to-production AI drug discovery pipeline in-house\u2014organic synthesis scientist, CADD/AIDD expert, and a systems engineer converting discovery algorithms into scalable pharma infrastructure\u2014an unusually vertically integrated build for a tech company.",
+          "A single role under the Xiaohe Health brand is training a multimodal medical large model with pretraining, SFT, and reinforcement learning, directly powering a consumer-facing \"AI Doctor\" app\u2014linking foundation-model R&D to a live healthcare product.",
+          "The biomedical research collaboration role explicitly sources, evaluates, and manages external academic partnerships while executing dry-lab experiments internally, showing that ByteDance's AI for Science team operates as both a research organization and a grants-style funding body for outside scientists."
+        ],
+        "health_delivery": [
+          "Xiaohe AI Doctor is a full-stack, in-house medical product\u2014not a feature bolted onto an existing app. 15 of 22 roles span its entire build: LLM training, reliability engineering, multimodal clinical reasoning, frontend/backend/mobile development, medical content review, and commercial operations, all under one brand.",
+          "Model safety and clinical accuracy are treated as a dedicated engineering discipline, not a compliance afterthought. At least 4 roles focus exclusively on reliability, evaluation, and evidence verification\u2014including medical knowledge grounding, claim verification, RLHF alignment with expert-annotated \"gold standard\" datasets, and automated evaluation agents benchmarked against clinical guidelines.",
+          "The product is expanding beyond direct-to-consumer into B2B/government healthcare delivery. One product manager role is dedicated to B/G-\u7aef (enterprise and government) medical AI, integrating offline clinical settings with the online platform, while three separate enterprise consulting roles sell Feishu-based digital transformation specifically to healthcare organizations."
+        ],
+        "agriculture": [],
+        "education": [
+          "Across 20+ roles, two parallel AI tutoring products \u2014 Doubao Aixue for China and Gauth for international markets \u2014 are staffed with nearly identical function sets (product managers, subject-matter experts, LLM engineers, frontend/backend developers, data annotators), showing a fully duplicated education product stack split by geography rather than consolidated.",
+          "Subject-specialist hiring spans biology, chemistry, Chinese language, and mathematics at both high-school and university levels, with dedicated data-annotation roles for each (e.g., separate high-school math and advanced math annotators). This granular, per-subject annotation workforce \u2014 not outsourced but built in-house \u2014 underpins a hands-on model-tuning pipeline where domain teachers directly define evaluation standards and debug AI output.",
+          "A distinct B2B sales and solutions layer (5 roles) targets universities, vocational schools, and research labs through Volcano Engine and the Creativity Service Platform, selling cloud/AI infrastructure and an enterprise learning product (\u8c46\u5305\u5de5\u4f5c\u5b66\u4e60\u5e73\u53f0) \u2014 a separate go-to-market from the consumer tutoring apps, with its own solutions architects, sales managers, and content operations staff."
+        ]
+      },
+      "social_impact_bullets": [
+        "All three roles sell ByteDance's commercial cloud and AI services \u2014 Volcano Engine, MaaS, SaaS \u2014 to universities, vocational schools, and national research labs, making higher education and public research the explicit customer, not a charitable beneficiary.",
+        "The beneficiary framing is thin: every description foregrounds revenue targets, sales quotas, and enterprise expansion metrics. These are standard enterprise sales and solutions-architecture positions repackaged under an education-sector vertical, not public-benefit or access-oriented work.",
+        "ByteDance is building a dedicated education-and-research sales vertical across two platform organizations (Volcano Engine and Creativity Service Platform), with overlapping mandates covering the same institution types, suggesting possible internal competition or parallel go-to-market strategies."
+      ],
+      "shift": [
+        "ByteDance is pulling back hardest from evals/red-teaming, product/app layer, and agents/tool-use, while modestly leaning into training infra/compute \u2014 especially custom AI chip supply chain and data center planning.",
+        "Net closures are broad-based across nearly every capability theme; the only positive signal is incremental hardware/infrastructure investment, suggesting a consolidation phase rather than a sharp strategic pivot."
+      ]
+    },
+    "Tencent": {
+      "building": [
+        "Agent infrastructure is among the largest hiring concentrations, spanning deep runtime engineering: agent loop execution engines, long-term memory, checkpoint/recovery, sandbox SRE, distributed tool calling, and dedicated CPU hardware optimization for agent workloads.",
+        "Tencent is building its own AI silicon software stack end-to-end: 8+ roles cover proprietary chip operator libraries, graph/operator compilers with auto-kernel generation, and custom inference/training frameworks \u2014 all referencing \"self-developed chips\" (\u81ea\u7814\u82af\u7247) \u2014 meaning custom accelerator effort extends well beyond hardware into a parallel software ecosystem.",
+        "Inference optimization appears staffed at a comparable scale to training infrastructure, with roles spanning distributed KV-cache systems, speculative diffusion sampling, consumer-GPU video model deployment, and production SRE covering inference SLI/SLO.",
+        "Gaming is not a secondary application of AI but a primary driver of research hiring: roles span controllable video generation with RL post-training for game types, 3D synthetic data pipelines in Unreal Engine for training video models, game-specific coding agent benchmarks, reinforcement-learning NPC behavior systems, and AI-native game design \u2014 with the game studios directly employing foundation-model researchers rather than consuming a central API.",
+        "WeChat is building a full agent operating system inside the messaging client \u2014 distinct roles cover an agent execution engine with multi-step reasoning and tool calling, a desktop-side agent framework with CLI/browser/mini-program control, context compression and cross-session memory, and a dedicated client engineer for the AI mini-program \u2014 assembling the components of a general-purpose computer-use agent embedded in a billion-user app.",
+        "Multimodal generative research (30 roles) is concentrated on video, not images: foundation-model architects for trillion-token video pretraining, KV-cache compression for long video, high-compression video tokenizers, controllable multi-signal video generation, and real-time streaming inference pipelines \u2014 a full vertical from architecture research through production encoding, with image work appearing mainly as a secondary capability.",
+        "Evaluation and red-teaming roles (9+) are building standalone infrastructure rather than ad-hoc test suites: automated eval pipelines with regression detection, SWE-bench/AgentBench adaptation, sandbox-isolated execution, A/B testing harnesses for agents, and AI-integrated testing tools \u2014 with separate teams for model accuracy, agent task completion, and end-to-end product quality, treating evaluation as a persistent engineering platform."
+      ],
+      "selling": [
+        "Southeast Asia dominates Tencent Cloud's international go-to-market build with 20+ roles spanning Indonesia, Thailand, Singapore, and Malaysia \u2014 solution architects, pre-sales engineers, content localization, and community ops \u2014 staffed as dedicated in-country teams, not remote coverage from headquarters.",
+        "WorkBuddy and CodeBuddy are being sold as a paired AI-agent platform into enterprise accounts through 5+ combined solution-lead and field-deployment-engineer roles in Beijing, Shanghai, and Shenzhen, with descriptions specifying RAG tuning, Connector ecosystems, and integration into Feishu/WeCom/Tencent Docs workflows \u2014 a named-product commercial push, not an R&D experiment.",
+        "Agentic AI gets its own global channel-ecosystem hire \u2014 a single dedicated \"Channel Growth Manager\" role tasked with recruiting technical AI-agent developers and model-aggregation hub partners worldwide, a motion that treats agent distribution as a distinct partner category separate from traditional cloud resale.",
+        "Japan and Korea each have dedicated solution-architect or business-development hires (3 roles total) with job descriptions written in Japanese and Korean respectively, signaling localized enterprise sales motions built for those markets rather than English-language regional coverage.",
+        "Every customer-facing cloud sales motion \u2014 across 30+ solution-architect, pre-sales, and account-manager roles \u2014 pairs AI and LLM capabilities (foundation models, TokenHub, AI Agents, MCP) directly with cloud infrastructure in the same job scope; no role sells pure IaaS or networking without an explicit AI-solution component.",
+        "Tencent Games funds its own AI compute procurement strategist and two AI + game-tech BD/investment managers through a games business-development unit that names 100+ global investment partners \u2014 an internal buyer of GPU supply and external dealmaker for AI-game convergence, operated independently from the cloud group's enterprise sales organization."
+      ],
+      "vertical_bullets": {
+        "health_rd": [],
+        "health_delivery": [
+          "All four roles embed AI into clinical and emergency workflows \u2014 not as a research layer but as production tooling spanning UX design, LLM/VLM algorithm optimization, and solutions architecture \u2014 showing AI is the unifying technical requirement across every Health Delivery function being staffed.",
+          "Two of four roles are pre-sales/solutions architects rather than product engineers, with one dedicated specifically to overseas healthcare enterprise customers, indicating the current push is commercializing and exporting an existing health-cloud stack, not building net-new product.",
+          "A single algorithm role pairs LLM and multimodal model work with unusually specific non-hospital scenarios \u2014 pre-hospital emergency, disaster warning, and senior care \u2014 an in-house investment in edge health domains that sit outside the traditional hospital IT buyer."
+        ],
+        "agriculture": [],
+        "education": [
+          "Two roles span two separate education businesses \u2014 a digital employment-matching platform applying AI to flexible job placement, and an executive-learning program for entrepreneurs \u2014 suggesting education investment across distinct audience segments and product types."
+        ]
+      },
+      "social_impact_bullets": [
+        "All three roles embed technical infrastructure \u2014 data pipelines, LLM/VLM optimization, policy frameworks \u2014 directly into public-welfare missions (emergency response, disaster warning, elder care, charitable products), meaning Tencent builds these social-impact capabilities in-house rather than outsourcing them.",
+        "Two of the three roles (\u516c\u76ca\u6570\u636e\u5de5\u7a0b\u5e08, \u65f6\u5149\u7b97\u6cd5-\u9ad8\u7ea7\u5de5\u7a0b\u5e08) apply advanced AI \u2014 large language models, multimodal models, automated evaluation, AB experimentation \u2014 to serve underserved populations (pre-hospital emergency patients, disaster-affected communities, elderly individuals), an unusual concentration of frontier-AI engineering aimed squarely at non-commercial beneficiaries.",
+        "The single global policy role (Associate, Global AI Policy) paired with two China-based engineering roles shows Tencent staffing social-impact AI work across both the regulatory-shaping layer and the product-building layer simultaneously, covering international governance and domestic deployment in one small cohort."
+      ],
+      "shift": [
+        "Pulling back from agents/tool-use (\u22128) and core model-building (post-training/RL \u22124, pretraining \u22123), signaling a pause in foundational capability investment.",
+        "Leaning into international go-to-market and product commercialization \u2014 most new roles are Southeast Asia/Korea localization, cloud solution architects, and WeChat AI product planning rather than research."
+      ]
+    },
+    "Amazon AGI": {
+      "building": [
+        "Agents and tool-use appear across numerous roles, striking for how deeply they penetrate non-AI business units \u2014 satellite diagnostics (Leo AI Foundations), clinical trials (Life Sciences Applied AI), content licensing (Prime Video), and seller assistants (SPX AI Lab) \u2014 making agentic AI Amazon's horizontal integration play.",
+        "Security and misuse prevention spans multiple dedicated teams building first-of-its-kind vulnerability auditing platforms for LLM-integrated software, MCP servers, and agent capabilities, plus real-time behavioral monitoring and prompt injection detection (AI & AGI Security, AISec).",
+        "Reinforcement learning gym construction is a repeated, specific hire across Frontier AI Assets and Foundational AI teams \u2014 at least six distinct roles building RL training environments and evaluation platforms for frontier LLMs \u2014 indicating RL-based post-training is being industrialized as internal infrastructure rather than treated as one-off research.",
+        "Robotics and embodied AI carry 164 roles, with a notable concentration in motor control via reinforcement and imitation learning for whole-body manipulation (Fauna team alone has four+ near-identical scientist postings), signaling a push toward learned locomotion and dexterous control rather than classical robotics approaches.",
+        "Edge and on-device AI is a distinct investment lane spanning Ring camera vision models, Alexa Edge AI multimodal models for constrained hardware, and Edge AI Product Science roles advancing efficient models for devices \u2014 at least eight roles building ML that runs locally, not in the cloud, an unusual pairing alongside massive cloud-inference hiring.",
+        "The Responsible AI team is simultaneously a governance platform engineering effort (real-time compliance visibility across thousands of AI systems) and a research bench covering controllability, privacy, fairness, and explainability \u2014 but at only nine alignment-and-safety roles versus 173 security roles, the investment overwhelmingly frames AI risk as a security problem rather than an alignment one."
+      ],
+      "selling": [
+        "Amazon Connect is the single AWS product most densely staffed with its own dedicated sales motion: 6+ applied AI solutions architects, a principal executive AI strategist, and GTM specialists all sell agentic AI for customer experience exclusively through Connect \u2014 no other AWS service gets this bespoke a field team in these postings.",
+        "Healthcare AI carries 3+ identical product management roles building end-to-end AI solutions that \"transform entire business functions,\" housed under a standalone AWS Applied AI Solutions unit \u2014 a vertical with its own product org, not just specialist overlays on general cloud sales.",
+        "AWS Professional Services fields 10+ AI/ML delivery consultants across general enterprise, EMEA, LATAM, and public sector, each designing and implementing customer AI workloads post-sale \u2014 the sheer duplication of this identical delivery role across geographies signals a capacity-constrained implementation bottleneck being staffed up fast.",
+        "Agentic AI is the unifying technical thread: roles spanning Bedrock/AgentCore solution architects, agentic CX specialists, AI-driven lifecycle GTM, and even a \"Kiro & Frontier Agents\" GTM lead all explicitly name agentic systems \u2014 the word \"agentic\" recurs across every function from engineering to field sales to delivery, an organization-wide push around a single architectural pattern.",
+        "Internal Amazon retail and supply chain AI hiring runs in parallel but through a wholly separate motion: product managers for seller recruitment AI, autonomous delivery network orchestration, and AI shopping marketing report into NBS, R2L, and Retail orgs \u2014 none touch AWS sales teams, keeping first-party consumption invisible to the external GTM machine.",
+        "Japan and EMEA each get dedicated specialist roles \u2014 a Japanese-language AI/ML partner domain specialist building partner ecosystem, DACH-focused agentic AI CX architects, and EMEA Frontier Activation AI specialists \u2014 but no equivalent ANZ or LATAM density beyond one-off hires, concentrating non-US investment in two regions."
+      ],
+      "vertical_bullets": {
+        "health_rd": [
+          "AWS Applied AI Solutions is building a dedicated life-sciences product org \u2014 spanning applied scientists, SDEs, product managers, and a product designer (7+ roles) \u2014 focused on two specific domains: AI agents for clinical trials and computational protein design/drug discovery, all under the \"AI teammates\" framing.",
+          "The go-to-market and delivery apparatus dwarfs the R&D build team: 20+ roles cover ProServe architects, delivery consultants, sales executives, and GTM specialists across North America, EMEA, and Denmark, all organized around packaging generative and agentic AI for pharmaceutical and HCLS enterprises \u2014 an unusually heavy services wrap for a product line this early.",
+          "A standalone \"Special Projects\" SDE role is building entirely new biotechnology products using LLM agents on Amazon Bedrock \u2014 the only role in the set that sits outside both AWS Applied AI Solutions and the HCLS services org, signaling a separate, skunkworks-style biotech effort operating independently from the main clinical-trials and drug-discovery pipeline."
+        ],
+        "health_delivery": [
+          "Across 12+ roles, AWS is staffing a full Healthcare AI product unit \u2014 product managers, applied scientists, software engineers, and a principal PM \u2014 all building first-party end-to-end AI products for clinical workflows under the Applied AI Solutions org, not just offering infrastructure.",
+          "A dense cluster of 10+ HCLS Professional Services and Solutions Architect roles focuses specifically on data platform modernization (lake, lakehouse, mesh) and AI/ML implementation for healthcare enterprises, pairing technical delivery consultants with dedicated healthcare sales executives \u2014 an integrated build-and-land motion.",
+          "Amazon Health Services' own delivery operations are hiring finance, revenue cycle, regulatory, security, and data platform roles spanning Amazon Pharmacy, One Medical, and Medicare value-based care \u2014 with multiple positions explicitly referencing AI-driven analytics, AI agents handling patient data, and AI-enabled revenue cycle management, embedding AI tooling directly into Amazon's first-party healthcare delivery stack."
+        ],
+        "agriculture": [
+          "A single Sr. Solutions Architect role targets agriculture and consulting customers specifically, packaging generative AI and intelligent automation on AWS as a sellable solution \u2014 making agriculture one of the named verticals with its own dedicated technical sales coverage."
+        ],
+        "education": [
+          "A single Front-End Engineer II role for PartyRock in Berlin is explicitly building an AI app-builder for education \u2014 teachers and students are the named users \u2014 making it Amazon's only dedicated education product hire in this entire set.",
+          "One Solutions Architect role in Australia is the sole customer-facing education-vertical position, providing technical advisory to education institutions on AWS adoption \u2014 a minimal footprint for a named vertical."
+        ]
+      },
+      "social_impact_bullets": [
+        "Across 30+ roles, AWS embeds engineers, architects, and sales specialists directly inside government agencies\u2014US federal/national security (requiring TS/SCI clearances), UK NHS, Australian intelligence, Colombian state governments\u2014building and deploying production AI systems on their behalf, not just selling licenses.",
+        "Two identical postings for a paid AI skills academy explicitly targeting people with disabilities in Japan stand apart from every other role here: the only hiring focused on a specific underserved population rather than a government or institutional customer.",
+        "Education and research roles (UK research councils, Australian education, US state/local and higher ed, GovTech ISVs rebuilding public-service software) are a small but distinct cluster\u2014around 6 positions\u2014where the beneficiary is academic or civic infrastructure rather than defense or healthcare."
+      ],
+      "shift": [
+        "Pulling back from product/app layer (net \u221219, largest negative swing), suggesting a pause in consumer-facing AI feature hiring in favor of upstream investment.",
+        "Leaning into training infra/compute, data pipeline, and robotics/embodied (each net +5 to +7), alongside modest gains in pretraining, evals/red-teaming, and security/misuse \u2014 signaling a shift toward foundational model-building and physical AI capabilities."
+      ]
+    },
+    "Microsoft Research": {
+      "building": [
+        "Inference and serving optimization is staffed at three seniority tiers \u2014 from SWE II through Principal \u2014 all drilling into the same low-level techniques: KV-cache management, prefix caching, speculative decoding, prefill/decode disaggregation. That depth across three roles signals a mature, vertically integrated serving stack being tuned in-house rather than wrapped around a vendor solution.",
+        "Five roles across training systems and AI frameworks treat hardware enablement, distributed parallelism, and networking as a single continuous surface. The training-systems Principal role explicitly connects asynchronous agent rollouts and feedback loops into the training pipeline \u2014 reinforcement-from-agents work embedded inside core infrastructure, not siloed in a research team.",
+        "A single AI Gateway Principal role is architected to serve multiple models, multiple providers, and agent workloads through one unified routing layer. The description's emphasis on latency, cost, and reliability across heterogeneous backends shows an internal multi-model orchestration plane, not a wrapper for one model family.",
+        "The AI frameworks cluster \u2014 three roles spanning hardware enablement, networking/tools, and performance benchmarking \u2014 combines embedded-systems and computer-architecture expertise with ML developer productivity, suggesting tight collaboration between hardware and software teams.",
+        "Security and misuse coverage is thin: just two roles, one an intern exploring AI-assisted hardware security, the other a Senior Security Engineer on Edge AI experiences. Neither targets model-level red-teaming or alignment; both sit at product and hardware boundaries, leaving model safety absent from this hiring surface.",
+        "A Principal Data Scientist role dedicated to AI infrastructure reliability and capacity planning at fleet scale appears alongside otherwise engineering-focused posts, suggesting GPU compute operations significant enough to warrant dedicated data-science support."
+      ],
+      "selling": [
+        "Four of six roles sell \"agentic AI\" capabilities \u2014 embedded in developer tools, ERP modernization, CRM revenue plays, and AI Foundry frameworks alike \u2014 making agentic AI the unifying product thesis across every solution area, not a standalone offering.",
+        "Two dedicated specialist roles split Dynamics 365 selling into separate CRM and ERP motions, each running full-cycle pursuits with distinct competitive positioning and business-case development \u2014 Microsoft staffs these as parallel pipelines, not one Dynamics team.",
+        "Two solution engineer roles pair demos, PoCs, and production-architecture co-design directly with technical decision makers and developers, sitting alongside strategic sellers \u2014 the motion is deployment-led presales, not hand-off-to-services.",
+        "A single Italian-speaking role targeting C-suite and Business Decision Makers for AI business process solutions marks a named-language European hire, staffing in-market enterprise coverage for Italy specifically rather than routing it through a regional hub.",
+        "One sales manager role explicitly requires AI-powered analytics and forecasting to run pipeline reviews and territory management \u2014 the sales leadership layer itself is instrumented with AI tooling, not just the products being sold."
+      ],
+      "vertical_bullets": {
+        "health_rd": [],
+        "health_delivery": [],
+        "agriculture": [],
+        "education": []
+      },
+      "social_impact_bullets": [],
+      "shift": [
+        "Microsoft Research is pulling back broadly across all capability themes, with the sharpest drawdowns in training infra/compute (\u221291) and agents/tool-use (\u221253), suggesting a significant hiring contraction or consolidation phase.",
+        "Zero new roles opened this week; the \u2212550 net closure is an across-the-board retrenchment rather than a strategic rebalancing toward any specific capability."
+      ]
+    }
+  },
   "jobs": [
     {
       "id": "greenhouse-anthropic-4461450008",
