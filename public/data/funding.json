@@ -1,10 +1,10 @@
 {
- "built_at": 1797951209,
+ "built_at": 1798037145,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 587535338,
+  "usd": 582912731,
   "activities": 558,
-  "donors": 62,
+  "donors": 63,
   "recipients": 75,
   "year_min": 2023,
   "year_max": 2026
@@ -13,8 +13,8 @@
   {
    "name": "Global / multi-country",
    "iso3": null,
-   "usd": 368300858,
-   "activities": 251
+   "usd": 363678251,
+   "activities": 250
   },
   {
    "name": "Argentina",
@@ -44,7 +44,7 @@
    "name": "South Africa",
    "iso3": "ZAF",
    "usd": 14388460,
-   "activities": 24
+   "activities": 25
   },
   {
    "name": "UZ",
@@ -470,8 +470,8 @@
  "by_donor": [
   {
    "donor": "Gates Foundation",
-   "usd": 129882979,
-   "activities": 132
+   "usd": 125260372,
+   "activities": 131
   },
   {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
@@ -777,6 +777,11 @@
    "donor": "United Nations Industrial Development Organization",
    "usd": 107,
    "activities": 2
+  },
+  {
+   "donor": "Invest International B.V.",
+   "usd": 0,
+   "activities": 1
   }
  ],
  "by_sector": [
@@ -790,7 +795,7 @@
   },
   {
    "code": "health_ai",
-   "usd": 93585071
+   "usd": 88962464
   },
   {
    "code": "education_skills",
@@ -832,7 +837,7 @@
   },
   {
    "year": 2025,
-   "usd": 51019988
+   "usd": 46397381
   },
   {
    "year": 2026,
@@ -841,14 +846,14 @@
  ],
  "flows": [
   {
-   "donor": "Gates Foundation",
-   "recipient": "Global / multi-country",
-   "usd": 77728595
-  },
-  {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
    "recipient": "Global / multi-country",
    "usd": 74574777
+  },
+  {
+   "donor": "Gates Foundation",
+   "recipient": "Global / multi-country",
+   "usd": 73105988
   },
   {
    "donor": "European Commission - Directorate-General for International Partnerships",
@@ -1419,25 +1424,6 @@
      "name": "Global / multi-country",
      "iso3": null,
      "usd": 5013300
-    }
-   ]
-  },
-  {
-   "id": "DAC-1601-INV-091193",
-   "title": "Safe Inference Algorithms for Drug Discovery",
-   "donor": "Gates Foundation",
-   "recipient": "Global / multi-country",
-   "sector": "Medical research",
-   "ai_category": "health_ai",
-   "usd": 4622607,
-   "year": 2025,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-091193",
-   "allocations": [
-    {
-     "name": "Global / multi-country",
-     "iso3": null,
-     "usd": 4622607
     }
    ]
   },
@@ -2879,29 +2865,9 @@
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=DAC-1601-INV-081890",
    "allocations": [
     {
-     "name": "Ethiopia",
-     "iso3": "ETH",
-     "usd": 110671
-    },
-    {
-     "name": "Kenya",
-     "iso3": "KEN",
-     "usd": 393496
-    },
-    {
-     "name": "Nigeria",
-     "iso3": "NGA",
-     "usd": 135264
-    },
-    {
-     "name": "Rwanda",
-     "iso3": "RWA",
-     "usd": 233639
-    },
-    {
-     "name": "Senegal",
-     "iso3": "SEN",
-     "usd": 61484
+     "name": "Zambia",
+     "iso3": "ZMB",
+     "usd": 36890
     },
     {
      "name": "South Africa",
@@ -2909,9 +2875,29 @@
      "usd": 73781
     },
     {
-     "name": "Zambia",
-     "iso3": "ZMB",
-     "usd": 36890
+     "name": "Senegal",
+     "iso3": "SEN",
+     "usd": 61484
+    },
+    {
+     "name": "Rwanda",
+     "iso3": "RWA",
+     "usd": 233639
+    },
+    {
+     "name": "Nigeria",
+     "iso3": "NGA",
+     "usd": 135264
+    },
+    {
+     "name": "Kenya",
+     "iso3": "KEN",
+     "usd": 393496
+    },
+    {
+     "name": "Ethiopia",
+     "iso3": "ETH",
+     "usd": 110671
     }
    ]
   },
@@ -11729,6 +11715,25 @@
     {
      "name": "Vietnam",
      "iso3": "VNM",
+     "usd": 0
+    }
+   ]
+  },
+  {
+   "id": "NL-KVK-83517626-TAST25S002",
+   "title": "Data and Analytics Services",
+   "donor": "Invest International B.V.",
+   "recipient": "South Africa",
+   "sector": "ICT",
+   "ai_category": "infrastructure_compute",
+   "usd": 0,
+   "year": 2025,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=NL-KVK-83517626-TAST25S002",
+   "allocations": [
+    {
+     "name": "South Africa",
+     "iso3": "ZAF",
      "usd": 0
     }
    ]
