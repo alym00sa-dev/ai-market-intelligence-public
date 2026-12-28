@@ -1,10 +1,10 @@
 {
- "built_at": 1798381256,
+ "built_at": 1798479517,
  "source_note": "IATI (via d-portal, keyless). AI-tagged by Claude. Amounts converted EUR\u2192USD (~1.08). OECD CRS to follow.",
  "totals": {
-  "usd": 582912731,
-  "activities": 557,
-  "donors": 62,
+  "usd": 583745817,
+  "activities": 556,
+  "donors": 63,
   "recipients": 75,
   "year_min": 2023,
   "year_max": 2026
@@ -13,8 +13,8 @@
   {
    "name": "Global / multi-country",
    "iso3": null,
-   "usd": 363678251,
-   "activities": 250
+   "usd": 362121183,
+   "activities": 248
   },
   {
    "name": "Argentina",
@@ -89,6 +89,12 @@
    "activities": 6
   },
   {
+   "name": "Malawi",
+   "iso3": "MWI",
+   "usd": 3915121,
+   "activities": 3
+  },
+  {
    "name": "PL",
    "iso3": "PL",
    "usd": 2979995,
@@ -129,12 +135,6 @@
    "iso3": null,
    "usd": 1645275,
    "activities": 3
-  },
-  {
-   "name": "Malawi",
-   "iso3": "MWI",
-   "usd": 1524967,
-   "activities": 2
   },
   {
    "name": "Vietnam",
@@ -475,8 +475,8 @@
   },
   {
    "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "usd": 77295035,
-   "activities": 18
+   "usd": 75737967,
+   "activities": 16
   },
   {
    "donor": "Wellcome Trust",
@@ -572,6 +572,11 @@
    "donor": "Ford Foundation",
    "usd": 2690000,
    "activities": 8
+  },
+  {
+   "donor": "UK - Department of Health and Social Care (DHSC)",
+   "usd": 2390154,
+   "activities": 1
   },
   {
    "donor": "U.S. Agency for International Development",
@@ -786,11 +791,11 @@
   },
   {
    "code": "research",
-   "usd": 100657155
+   "usd": 99100087
   },
   {
    "code": "health_ai",
-   "usd": 88962464
+   "usd": 91352618
   },
   {
    "code": "education_skills",
@@ -828,7 +833,7 @@
   },
   {
    "year": 2024,
-   "usd": 357006574
+   "usd": 359396728
   },
   {
    "year": 2025,
@@ -836,19 +841,19 @@
   },
   {
    "year": 2026,
-   "usd": 24310027
+   "usd": 22752959
   }
  ],
  "flows": [
   {
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Global / multi-country",
-   "usd": 74574777
-  },
-  {
    "donor": "Gates Foundation",
    "recipient": "Global / multi-country",
    "usd": 73105988
+  },
+  {
+   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
+   "recipient": "Global / multi-country",
+   "usd": 73017709
   },
   {
    "donor": "European Commission - Directorate-General for International Partnerships",
@@ -1001,6 +1006,11 @@
    "usd": 2525064
   },
   {
+   "donor": "UK - Department of Health and Social Care (DHSC)",
+   "recipient": "Malawi",
+   "usd": 2390154
+  },
+  {
    "donor": "United States",
    "recipient": "Turkey",
    "usd": 2121464
@@ -1034,11 +1044,6 @@
    "donor": "Gates Foundation",
    "recipient": "Bangladesh",
    "usd": 1772660
-  },
-  {
-   "donor": "Open Society Foundations",
-   "recipient": "Global / multi-country",
-   "usd": 1730000
   }
  ],
  "activities": [
@@ -1955,6 +1960,25 @@
    ]
   },
   {
+   "id": "GB-GOV-10-RP_07_304311",
+   "title": "NIHR GHRP: Transforming diagnosis of tuberculosis through adaptive artificial intelligence imaging",
+   "donor": "UK - Department of Health and Social Care (DHSC)",
+   "recipient": "Malawi",
+   "sector": "Medical research",
+   "ai_category": "health_ai",
+   "usd": 2390154,
+   "year": 2024,
+   "source": "IATI",
+   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-10-RP_07_304311",
+   "allocations": [
+    {
+     "name": "Malawi",
+     "iso3": "MWI",
+     "usd": 2390154
+    }
+   ]
+  },
+  {
    "id": "CRS-2024-6236875",
    "title": "Vitafluence Vaccine Development AI - RNA layer",
    "donor": "Gates Foundation",
@@ -2312,25 +2336,6 @@
      "name": "India",
      "iso3": "IND",
      "usd": 1591120
-    }
-   ]
-  },
-  {
-   "id": "GB-GOV-1-400868-401",
-   "title": "Next GenAI Cures Platform",
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Global / multi-country",
-   "sector": "Medical research",
-   "ai_category": "research",
-   "usd": 1557068,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400868-401",
-   "allocations": [
-    {
-     "name": "Global / multi-country",
-     "iso3": null,
-     "usd": 1557068
     }
    ]
   },
@@ -11763,25 +11768,6 @@
    "year": 2024,
    "source": "IATI",
    "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400191",
-   "allocations": [
-    {
-     "name": "Global / multi-country",
-     "iso3": null,
-     "usd": 0
-    }
-   ]
-  },
-  {
-   "id": "GB-GOV-1-400868",
-   "title": "AI for Development Science Breakthroughs",
-   "donor": "UK - Foreign, Commonwealth Development Office (FCDO)",
-   "recipient": "Global / multi-country",
-   "sector": "Medical research",
-   "ai_category": "research",
-   "usd": 0,
-   "year": 2026,
-   "source": "IATI",
-   "url": "https://d-portal.org/ctrack.html?reporting_ref=#view=act&aid=GB-GOV-1-400868",
    "allocations": [
     {
      "name": "Global / multi-country",
